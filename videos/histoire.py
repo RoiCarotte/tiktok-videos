@@ -120,6 +120,7 @@ def fin(c, t):
 
 
 C = [0, 2.5, 8.5, 14, 19.5, 22]
-lancer("histoire-fausse", [accroche, cleopatre, oxford, guerre, fin], C, [(1, 1, 1)] * 5,
-       [0, 1.9, 4.6, 5.6, 7.9, 9.8, 11.4, 13.5, 15.2, 17, 19.1, 21.3], fond=(236, 222, 192), halo=14, deco=None, lueur=False,
-       chocs=[4.8, 11.8, 17.6], tics=[3.8, 4.3, 5.5, 6.2] + [15.4 + .25 * i for i in range(9)], ton=.84)
+if __name__ == "__main__":
+    lancer("histoire-fausse", [accroche, cleopatre, oxford, guerre, fin], C, [(1, 1, 1)] * 5,
+           [0, 1.9, 4.6, 5.6, 7.9, 9.8, 11.4, 13.5, 15.2, 17, 19.1, 21.3], fond=(236, 222, 192), halo=14, deco=None, lueur=False,
+           chocs=[4.8, 11.8, 17.6], tics=[3.8, 4.3, 5.5, 6.2] + [15.4 + .25 * i for i in range(9)], ton=.84)
