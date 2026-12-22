@@ -20,5 +20,11 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 5. Ajouter le mp4, le script et l'entrée du journal ; commit et push sur `main`.
 6. Lien à donner à Buffer (`upload_asset`) : `https://raw.githubusercontent.com/RoiCarotte/tiktok-videos/main/videos/<nom>.mp4`.
 
+## Histoires racontées (voix off et personnages)
+- Modèle : `videos/place_vide.py` (scènes calées sur la voix), `persos.py` (personnages et décors originaux), `voix.py` (voix française locale ; `sid=5`). `pip install --break-system-packages sherpa-onnx soundfile`.
+- Une histoire différente à chaque fois. Si elle est longue : plusieurs parties, un jour chacune (partie 1, le lendemain partie 2...), 4 au maximum, avec « PARTIE n » affiché et une fin qui donne envie de voir la suite.
+- Personnages, textes et nom à nous : ne jamais reprendre ceux d'une autre chaîne. Ne pas présenter une histoire inventée comme vraie.
+- Contrôler la voix en la retranscrivant avec Whisper (sherpa-onnx, modèle small) : Claude n'entend pas le son.
+
 ## Bilan du dimanche
 Lire dans Buffer (`list_posts`, `includeMetrics: true`) toutes les statistiques fournies : vues, likes, commentaires, partages. Comparer à âge égal (une vidéo de la veille n'a pas eu le temps de monter). Noter le résultat dans `journal.json`. Avec moins de 8 vidéos, parler d'indice, pas de conclusion. Environ 2 vidéos sur 3 reprennent le style gagnant, 1 sur 3 essaie autre chose.

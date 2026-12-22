@@ -95,10 +95,10 @@ def boite(c, x, y, w, h, r, col, a=1):
 class V: pass          # réglages de la vidéo, hérités par les processus de rendu (fork)
 
 
-def lancer(nom, scenes, cuts, acc, stills, fond=(9, 7, 20), halo=42, deco="etoiles", lueur=True, chocs=(), tics=(), ton=1.0):
-    """fond = RVB 0-255 ; deco = etoiles | bulles | None ; chocs, tics = instants (s) des sons."""
+def lancer(nom, scenes, cuts, acc, stills, fond=(9, 7, 20), halo=42, deco="etoiles", lueur=True, chocs=(), tics=(), ton=1.0, zoom=True, son=None):
+    """zoom=False : coupes franches ; son(chemin) remplace la musique ; fond = RVB 0-255 ; deco = etoiles | bulles | None ; chocs, tics = instants (s) des sons."""
     V.nom, V.scenes, V.cuts, V.acc, V.fond, V.halo, V.deco, V.lueur, V.bg = nom, scenes, cuts, acc, fond, halo, deco, lueur, None
-    V.chocs, V.tics, V.ton = chocs, tics, ton
+    V.chocs, V.tics, V.ton, V.zoom = chocs, tics, ton, zoom
     n = len(scenes)
     assert n == len(acc) == len(cuts) - 1
     if sys.argv[1:] == ["stills"]:
@@ -107,7 +107,7 @@ def lancer(nom, scenes, cuts, acc, stills, fond=(9, 7, 20), halo=42, deco="etoil
         cv2.imwrite("stills.jpg", np.vstack([np.hstack(im[k:k + 6]) for k in range(0, len(im), 6)]))
         return
     with get_context("fork").Pool(2) as p: p.map(render, range(n), chunksize=1)
-    audio("son.wav")
+    (son or audio)("son.wav")
     open("l.txt", "w").write("".join(f"file 's{i}.mp4'\n" for i in range(n)))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-i", "l.txt", "-i", "son.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                     "-af", "loudnorm=I=-14:TP=-1.5", "-ar", "44100", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", nom + ".mp4"], check=True)
@@ -156,7 +156,7 @@ def frame(t):
     c = cairo.Context(cairo.ImageSurface.create_for_data(memoryview(buf.reshape(-1)), cairo.FORMAT_RGB24, W, H))
     if V.deco == "etoiles": stars(c, t)
     if V.deco == "bulles": bulles(c, t)
-    e = prog(t, b - .18, b) if i < n - 1 else 0           # exit: fly through the text
+    e = prog(t, b - .18, b) if V.zoom and i < n - 1 else 0           # exit: fly through the text
     c.save()
     if e:
         k = 1 + .6 * e * e; c.translate(540, 960); c.scale(k, k); c.translate(-540, -960); c.push_group()
