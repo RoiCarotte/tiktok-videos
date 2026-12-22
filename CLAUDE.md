@@ -5,7 +5,7 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 
 ## Règles fixes
 - Une vidéo par jour à 18h00 (Europe/Paris), TikTok uniquement, sans rien payer.
-- Publication par **Buffer** (gratuit : 10 posts en attente à la fois). Metricool sert seulement aux statistiques, sauf pour la première vidéo (23/12/2026). Ne jamais mettre la même vidéo dans les deux.
+- Publication par **Buffer** (gratuit : 10 posts en attente à la fois). Metricool n'est plus utilisé.
 - Toujours en **brouillon** Buffer (`saveToDraft: true`), à la date et l'heure prévues (`customScheduled`). Le propriétaire approuve lui-même. Ne jamais publier directement.
 - Mention IA activée (`metadata.tiktok.isAiGenerated: true`).
 - Thèmes en rotation : espace et science, animaux et nature, corps humain et cerveau, histoire et records.
@@ -21,4 +21,4 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 6. Lien à donner à Buffer (`upload_asset`) : `https://raw.githubusercontent.com/RoiCarotte/tiktok-videos/main/videos/<nom>.mp4`.
 
 ## Bilan du dimanche
-Lire dans Metricool vues, likes, commentaires, partages, temps moyen regardé et taux de vidéo vue en entier. Comparer à âge égal (une vidéo de la veille n'a pas eu le temps de monter). Noter le résultat dans `journal.json`. Avec moins de 8 vidéos, parler d'indice, pas de conclusion. Environ 2 vidéos sur 3 reprennent le style gagnant, 1 sur 3 essaie autre chose.
+Lire dans Buffer (`list_posts`, `includeMetrics: true`) toutes les statistiques fournies : vues, likes, commentaires, partages. Comparer à âge égal (une vidéo de la veille n'a pas eu le temps de monter). Noter le résultat dans `journal.json`. Avec moins de 8 vidéos, parler d'indice, pas de conclusion. Environ 2 vidéos sur 3 reprennent le style gagnant, 1 sur 3 essaie autre chose.
