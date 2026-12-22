@@ -21,6 +21,7 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 6. Lien à donner à Buffer (`upload_asset`) : `https://raw.githubusercontent.com/RoiCarotte/tiktok-videos/main/videos/<nom>.mp4`.
 
 ## Histoires racontées (voix off et personnages)
+**Format abandonné : le propriétaire l'a vu le 22/12/2026 et n'en veut pas. Ne plus en faire, sauf s'il le redemande.** Notes gardées pour mémoire :
 - Modèle : `videos/place_vide.py` (scènes calées sur la voix), `persos.py` (personnages et décors originaux), `voix.py` (voix française locale ; `sid=5`). `pip install --break-system-packages sherpa-onnx soundfile`.
 - Une histoire différente à chaque fois. Si elle est longue : plusieurs parties, un jour chacune (partie 1, le lendemain partie 2...), 4 au maximum, avec « PARTIE n » affiché et une fin qui donne envie de voir la suite.
 - Personnages, textes et nom à nous : ne jamais reprendre ceux d'une autre chaîne. Ne pas présenter une histoire inventée comme vraie.
