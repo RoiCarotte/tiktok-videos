@@ -1,0 +1,6 @@
+*.tmp.mp4
+s[0-9].mp4
+son.wav
+l.txt
+stills.jpg
+__pycache__/
