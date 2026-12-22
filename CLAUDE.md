@@ -4,7 +4,8 @@ Vidéos animées 1080x1920, 20 à 25 s, en français, fabriquées en Python (cai
 Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 
 ## Règles fixes
-- Publication un jour sur deux à 18h00 (Europe/Paris), TikTok uniquement.
+- Une vidéo par jour à 18h00 (Europe/Paris), TikTok uniquement, sans rien payer.
+- Metricool gratuit : 20 publications par mois civil, remise à zéro le 1er. Avant chaque brouillon, compter les vidéos du mois dans `journal.json`. À partir de la 21e, ne pas créer de brouillon : envoyer la vidéo et la description au propriétaire, qui la poste à la main dans TikTok. Ne jamais proposer de contourner cette limite.
 - Toujours en **brouillon** Metricool (`"draft": true`). Le propriétaire approuve lui-même. Ne jamais publier directement.
 - Mention IA activée (`"isAigc": true`).
 - Thèmes en rotation : espace et science, animaux et nature, corps humain et cerveau, histoire et records.
