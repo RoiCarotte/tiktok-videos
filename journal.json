@@ -25,7 +25,7 @@
       "format": "3 faits, réponse à l'accroche en n°3",
       "duree_s": 21.5,
       "prevue": "2026-12-23T18:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [
         "le poulpe a 3 cœurs et le sang bleu",
         "le wombat fait jusqu'à 100 crottes en cubes par jour",
@@ -40,7 +40,7 @@
       "format": "quiz vrai ou faux",
       "duree_s": 23,
       "prevue": "2026-12-24T18:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [
         "on est plus grand le matin, d'environ 1 cm",
         "on n'utilise pas que 10 % de son cerveau",
@@ -55,7 +55,7 @@
       "format": "test d'illusions d'optique",
       "duree_s": 23,
       "prevue": "2026-12-25T18:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [
         "illusion de Müller-Lyer",
         "illusion d'Ebbinghaus",
@@ -70,7 +70,7 @@
       "format": "frise animée, fond clair",
       "duree_s": 22,
       "prevue": "2026-12-26T18:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [
         "Cléopâtre plus proche de nous que de la Grande Pyramide",
         "Oxford plus ancienne que l'Empire aztèque",
@@ -85,7 +85,7 @@
       "format": "une seule histoire qui monte",
       "duree_s": 26.5,
       "prevue": "2026-12-27T18:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [
         "42 plis d'une feuille de 0,1 mm = 439 805 km, plus que la distance Terre-Lune",
         "record de pliage : 12 plis (2002)"
