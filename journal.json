@@ -1,19 +1,82 @@
 {
   "style_gagnant": null,
-  "theme_suivant": "animaux et nature",
+  "theme_suivant": "libre, sauf un sujet déjà traité dans la semaine",
   "videos": [
     {
       "nom": "3-faits-fous-espace",
       "theme": "espace et science",
       "style": "3 faits, néon sur fond sombre, rythme 120 bpm",
       "duree_s": 21,
-      "prevue": "2026-12-23T18:00:00+01:00",
-      "etat": "brouillon Buffer, à approuver",
+      "prevue": "2026-12-22T22:13:00+01:00",
+      "etat": "publiée",
       "faits": [
         "un jour sur Vénus dure plus longtemps qu'une année",
         "une petite cuillère d'étoile à neutrons pèse environ un milliard de tonnes",
         "les traces de pas sur la Lune tiennent au moins un million d'années"
       ],
+      "stats": null,
+      "lien": "https://tiktok.com/@roi_carotte/video/7722239277177867553",
+      "format": "3 faits",
+      "description": "Une petite cuillère qui pèse 1 milliard de tonnes 🤯 3 faits fous sur l'espace : lequel t'a le plus choqué, 1, 2 ou 3 ? 👇 #espace #science #lesaviezvous #astronomie #apprendresurtiktok"
+    },
+    {
+      "nom": "3-animaux-incroyables",
+      "theme": "animaux et nature",
+      "format": "3 faits, réponse à l'accroche en n°3",
+      "duree_s": 21.5,
+      "prevue": "2026-12-23T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [
+        "le poulpe a 3 cœurs et le sang bleu",
+        "le wombat fait jusqu'à 100 crottes en cubes par jour",
+        "la méduse Turritopsis dohrnii peut revenir au stade polype"
+      ],
+      "description": "Cette méduse peut redevenir bébé 😱 Tu voudrais quel super-pouvoir : 1, 2 ou 3 ? 👇 #animaux #nature #lesaviezvous #ocean #apprendresurtiktok",
+      "stats": null
+    },
+    {
+      "nom": "quiz-corps-humain",
+      "theme": "corps humain et cerveau",
+      "format": "quiz vrai ou faux",
+      "duree_s": 23,
+      "prevue": "2026-12-24T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [
+        "on est plus grand le matin, d'environ 1 cm",
+        "on n'utilise pas que 10 % de son cerveau",
+        "2 millions de globules rouges par seconde"
+      ],
+      "description": "Tu fais 3 sur 3 ? 🧠 Mets ton score en commentaire, sans tricher 👇 #quiz #vraioufaux #corpshumain #culturegenerale #apprendresurtiktok",
+      "stats": null
+    },
+    {
+      "nom": "illusions-cerveau",
+      "theme": "corps humain et cerveau",
+      "format": "test d'illusions d'optique",
+      "duree_s": 23,
+      "prevue": "2026-12-25T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [
+        "illusion de Müller-Lyer",
+        "illusion d'Ebbinghaus",
+        "contraste simultané"
+      ],
+      "description": "Ton cerveau te ment, et voici 3 preuves 👀 Tu t'es fait avoir combien de fois ? #illusion #illusiondoptique #cerveau #test #apprendresurtiktok",
+      "stats": null
+    },
+    {
+      "nom": "histoire-fausse",
+      "theme": "histoire et records",
+      "format": "frise animée, fond clair",
+      "duree_s": 22,
+      "prevue": "2026-12-26T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [
+        "Cléopâtre plus proche de nous que de la Grande Pyramide",
+        "Oxford plus ancienne que l'Empire aztèque",
+        "guerre anglo-zanzibarite de 1896, 38 à 45 min"
+      ],
+      "description": "Cléopâtre est plus proche de nous que des pyramides 🤯 Tu en savais combien sur 3 ? #histoire #culturegenerale #lesaviezvous #cleopatre #apprendresurtiktok",
       "stats": null
     }
   ],
