@@ -4,7 +4,7 @@ Vidéos animées 1080x1920, 20 à 25 s, en français, fabriquées en Python (cai
 Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 
 ## Règles fixes
-- 10 vidéos par semaine, TikTok uniquement, sans rien payer : une chaque jour à 18h00, plus une deuxième à 12h00 le mercredi, le samedi et le dimanche (Europe/Paris). Semaine du 21/12/2026 : bonus vendredi 25, samedi 26 et dimanche 27 à 12h00.
+- 10 vidéos par semaine, TikTok uniquement, sans rien payer : une chaque jour à 18h00, plus une deuxième à 12h00 le lundi, le mercredi et le vendredi (Europe/Paris). Avant de fabriquer, regarder dans `journal.json` les créneaux déjà pris et ne remplir que les créneaux vides.
 - Publication par **Buffer** (gratuit : 10 posts en attente à la fois). Metricool n'est plus utilisé.
 - Le propriétaire regarde et valide les vidéos dans la conversation Claude, en une fois pour la semaine. Sans son accord écrit sur une vidéo, rien n'est programmé ni publié. Une vidéo validée est programmée dans Buffer (`customScheduled`, `saveToDraft: false`).
 - Mention IA activée (`metadata.tiktok.isAiGenerated: true`).
