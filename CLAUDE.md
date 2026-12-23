@@ -4,7 +4,7 @@ Vidéos animées 1080x1920, 20 à 25 s, en français, fabriquées en Python (cai
 Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 
 ## Règles fixes
-- Une vidéo par jour à 18h00 (Europe/Paris), TikTok uniquement, sans rien payer.
+- 10 vidéos par semaine, TikTok uniquement, sans rien payer : une chaque jour à 18h00, plus une deuxième à 12h00 le mercredi, le samedi et le dimanche (Europe/Paris). Semaine du 21/12/2026 : bonus vendredi 25, samedi 26 et dimanche 27 à 12h00.
 - Publication par **Buffer** (gratuit : 10 posts en attente à la fois). Metricool n'est plus utilisé.
 - Le propriétaire regarde et valide les vidéos dans la conversation Claude, en une fois pour la semaine. Sans son accord écrit sur une vidéo, rien n'est programmé ni publié. Une vidéo validée est programmée dans Buffer (`customScheduled`, `saveToDraft: false`).
 - Mention IA activée (`metadata.tiktok.isAiGenerated: true`).
@@ -14,7 +14,7 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 
 ## Fabriquer une vidéo
 1. Lire `journal.json` : thème suivant, style à reprendre (`style_gagnant`), faits déjà utilisés.
-2. Créer `videos/<nom>.py` avec `from moteur import *` : des scènes `f(c, t)` puis `lancer(...)`. Modèles : `animaux.py` (3 faits), `quiz_corps.py` (quiz), `histoire.py` (frise, fond clair), `illusions.py` (test). La première image sert de couverture : l'accroche doit y être lisible.
+2. Créer `videos/<nom>.py` avec `from moteur import *` : des scènes `f(c, t)` puis `lancer(...)`. Modèles : `animaux.py` (3 faits), `quiz_corps.py` (quiz), `histoire.py` (frise, fond clair), `illusions.py` (test), `feuille.py` (une histoire qui monte), `carte.py` (cartes à la vraie échelle, `pays.json`), `baies.py` (jeu rapide), `intrus_noel.py` (trouve l'intrus). La première image sert de couverture : l'accroche doit y être lisible.
 3. `pip install --break-system-packages cairocffi opencv-python-headless`, puis `python3 <nom>.py stills`, regarder `stills.jpg` : rien ne dépasse, rien ne se chevauche. Zone sûre : y entre 220 et 1520, x entre 90 et 960.
 4. `python3 <nom>.py render`, vérifier taille, durée et présence du son avec ffprobe.
 5. Ajouter le mp4, le script et l'entrée du journal ; commit et push sur `main`.
