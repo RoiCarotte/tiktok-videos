@@ -47,7 +47,7 @@ def accroche(c, t):
     t += 1.1; neige(c, t)
     for i in range(3): c.save(); c.translate(260 + 280 * i, 600 + 12 * math.sin(t * 4 + i)); (sapin, bonnet, bonhomme)[i](c, 135, False); c.restore()
     text(c, "TROUVE L'INTRUS", 540, 930, 104, WHITE)
-    text(c, "EN 4 SECONDES", 540, 1060, 116, OR, t, .3)
+    text(c, "EN 4 SECONDES", 540, 1060, 112, OR, t, .3)
     text(c, "SPÉCIAL NOËL", 540, 1190, 84, (1, .5, .5), t, .8)
     text(c, "LE NIVEAU 3 EST DUR...", 540, 1330, 66, WHITE, t, 1.3)
 
