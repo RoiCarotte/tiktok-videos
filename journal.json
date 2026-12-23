@@ -110,7 +110,7 @@
       "format": "trouve l'intrus chronométré",
       "duree_s": 25.25,
       "prevue": "2026-12-25T12:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [],
       "description": "Trouve l'intrus en 4 secondes 🎄 Tu as eu le niveau 3 ? Défie ta famille 👇 #noel #jeu #defi #trouvelintrus #famille",
       "stats": null
@@ -121,7 +121,7 @@
       "format": "duel de cartes à la vraie échelle",
       "duree_s": 24,
       "prevue": "2026-12-28T12:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [
         "l'Afrique est 14 fois plus grande que le Groenland",
         "le Texas est plus grand que la France métropolitaine",
@@ -136,7 +136,7 @@
       "format": "jeu rapide, 6 questions",
       "duree_s": 22.5,
       "prevue": "2026-12-30T12:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [
         "banane, pastèque et tomate sont des baies",
         "framboise, cerise et fraise n'en sont pas"
