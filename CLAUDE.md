@@ -1,6 +1,6 @@
 # Vidéos TikTok de RoiCarotte
 
-Vidéos animées 1080x1920, 20 à 25 s, en français, fabriquées en Python (cairo + ffmpeg).
+Vidéos animées 1080x1920, 10 à 15 s, en français, fabriquées en Python (cairo + ffmpeg).
 Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 
 ## Règles fixes
@@ -8,7 +8,13 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 - Publication par **Buffer** (gratuit : 10 posts en attente à la fois). Metricool n'est plus utilisé.
 - Le propriétaire regarde et valide les vidéos dans la conversation Claude, en une fois pour la semaine. Sans son accord écrit sur une vidéo, rien n'est programmé ni publié. Une vidéo validée est programmée dans Buffer (`customScheduled`, `saveToDraft: false`).
 - Mention IA activée (`metadata.tiktok.isAiGenerated: true`).
-- Varier les sujets ET les formats dans une même semaine (3 faits, quiz, frise, illusions, défi...). Jamais deux fois le même sujet. Durée 20 à 35 s, avec un essai plus long de temps en temps.
+- **Nouveau format depuis le 27/12/2026** (les premières vidéos étaient quittées après 3 à 5 s sur 21 à 25 s) :
+  - Pas d'intro ni de carte de titre : l'image la plus surprenante, déjà en mouvement, dès la première image, avec l'accroche en quelques mots par-dessus.
+  - 10 à 15 s, une seule idée par vidéo. La réponse arrive vers la fin, et la dernière image s'enchaîne avec la première (boucle).
+  - Quelque chose de nouveau à l'écran toutes les 1 à 2 s. Pas d'écran de fin « dis-le en commentaire » : la question va dans la description.
+  - Deux thèmes seulement : illusions et défis visuels ; faits surprenants montrés en image. Quiz vrai/faux en pause. Jamais deux fois la même idée.
+  - Sur 2 ou 3 vidéos de la semaine, tester une voix (`voix.py`) qui dit juste le fait. Pas de personnages ni d'histoire racontée.
+  - Les vidéos déjà programmées avant cette date restent comme elles sont.
 - Chaque fait est vérifié sur au moins deux sources fiables avant d'être écrit. Pas de conseil médical, pas de personne réelle vivante, pas de personnage ou musique protégés.
 - Ne jamais refaire un fait déjà listé dans `journal.json`.
 
@@ -28,4 +34,5 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 - Contrôler la voix en la retranscrivant avec Whisper (sherpa-onnx, modèle small) : Claude n'entend pas le son.
 
 ## Bilan du dimanche
+Chiffre le plus important : temps moyen regardé divisé par la durée. Objectif : passer d'environ 20 % à 50 %. Comparer l'ancien et le nouveau format, avec et sans voix.
 Lire dans Buffer (`list_posts`, `includeMetrics: true`) toutes les statistiques fournies : vues, likes, commentaires, partages. Comparer à âge égal (une vidéo de la veille n'a pas eu le temps de monter). Noter le résultat dans `journal.json`. Avec moins de 8 vidéos, parler d'indice, pas de conclusion. Environ 2 vidéos sur 3 reprennent le style gagnant, 1 sur 3 essaie autre chose.

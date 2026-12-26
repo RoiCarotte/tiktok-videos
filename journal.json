@@ -1,6 +1,6 @@
 {
   "style_gagnant": null,
-  "theme_suivant": "libre, sauf un sujet déjà traité dans la semaine",
+  "theme_suivant": "nouveau format court, voir CLAUDE.md",
   "videos": [
     {
       "nom": "3-faits-fous-espace",
@@ -14,7 +14,15 @@
         "une petite cuillère d'étoile à neutrons pèse environ un milliard de tonnes",
         "les traces de pas sur la Lune tiennent au moins un million d'années"
       ],
-      "stats": null,
+      "stats": {
+        "releve": "2026-12-25T19:08+01:00",
+        "vues": 257,
+        "temps_moyen_s": 4.3,
+        "part_regardee": 0.2,
+        "likes": 1,
+        "commentaires": 0,
+        "partages": 0
+      },
       "lien": "https://tiktok.com/@roi_carotte/video/7722239277177867553",
       "format": "3 faits",
       "description": "Une petite cuillère qui pèse 1 milliard de tonnes 🤯 3 faits fous sur l'espace : lequel t'a le plus choqué, 1, 2 ou 3 ? 👇 #espace #science #lesaviezvous #astronomie #apprendresurtiktok"
@@ -25,14 +33,22 @@
       "format": "3 faits, réponse à l'accroche en n°3",
       "duree_s": 21.5,
       "prevue": "2026-12-23T18:00:00+01:00",
-      "etat": "programmée",
+      "etat": "publiée",
       "faits": [
         "le poulpe a 3 cœurs et le sang bleu",
         "le wombat fait jusqu'à 100 crottes en cubes par jour",
         "la méduse Turritopsis dohrnii peut revenir au stade polype"
       ],
       "description": "Cette méduse peut redevenir bébé 😱 Tu voudrais quel super-pouvoir : 1, 2 ou 3 ? 👇 #animaux #nature #lesaviezvous #ocean #apprendresurtiktok",
-      "stats": null
+      "stats": {
+        "releve": "2026-12-25T19:08+01:00",
+        "vues": 251,
+        "temps_moyen_s": 4.38,
+        "part_regardee": 0.2,
+        "likes": 1,
+        "commentaires": 0,
+        "partages": 1
+      }
     },
     {
       "nom": "quiz-corps-humain",
@@ -40,14 +56,22 @@
       "format": "quiz vrai ou faux",
       "duree_s": 23,
       "prevue": "2026-12-24T18:00:00+01:00",
-      "etat": "programmée",
+      "etat": "publiée",
       "faits": [
         "on est plus grand le matin, d'environ 1 cm",
         "on n'utilise pas que 10 % de son cerveau",
         "2 millions de globules rouges par seconde"
       ],
       "description": "Tu fais 3 sur 3 ? 🧠 Mets ton score en commentaire, sans tricher 👇 #quiz #vraioufaux #corpshumain #culturegenerale #apprendresurtiktok",
-      "stats": null
+      "stats": {
+        "releve": "2026-12-25T19:08+01:00",
+        "vues": 247,
+        "temps_moyen_s": 2.82,
+        "part_regardee": 0.12,
+        "likes": 0,
+        "commentaires": 0,
+        "partages": 0
+      }
     },
     {
       "nom": "illusions-cerveau",
@@ -55,14 +79,22 @@
       "format": "test d'illusions d'optique",
       "duree_s": 23,
       "prevue": "2026-12-25T18:00:00+01:00",
-      "etat": "programmée",
+      "etat": "publiée",
       "faits": [
         "illusion de Müller-Lyer",
         "illusion d'Ebbinghaus",
         "contraste simultané"
       ],
       "description": "Ton cerveau te ment, et voici 3 preuves 👀 Tu t'es fait avoir combien de fois ? #illusion #illusiondoptique #cerveau #test #apprendresurtiktok",
-      "stats": null
+      "stats": {
+        "releve": "2026-12-25T19:08+01:00",
+        "vues": 76,
+        "temps_moyen_s": 4.86,
+        "part_regardee": 0.21,
+        "likes": 1,
+        "commentaires": 0,
+        "partages": 0
+      }
     },
     {
       "nom": "histoire-fausse",
@@ -110,10 +142,18 @@
       "format": "trouve l'intrus chronométré",
       "duree_s": 25.25,
       "prevue": "2026-12-25T12:00:00+01:00",
-      "etat": "programmée",
+      "etat": "publiée",
       "faits": [],
       "description": "Trouve l'intrus en 4 secondes 🎄 Tu as eu le niveau 3 ? Défie ta famille 👇 #noel #jeu #defi #trouvelintrus #famille",
-      "stats": null
+      "stats": {
+        "releve": "2026-12-25T19:08+01:00",
+        "vues": 255,
+        "temps_moyen_s": 3.63,
+        "part_regardee": 0.14,
+        "likes": 5,
+        "commentaires": 0,
+        "partages": 0
+      }
     },
     {
       "nom": "la-carte-te-ment",
