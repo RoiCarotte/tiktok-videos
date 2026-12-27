@@ -2,8 +2,8 @@
  {
   "id": "a1",
   "qui": "L",
-  "dit": "On est perdus, Milo. Avoue-le.",
-  "affiche": "On est perdus, Milo. Avoue-le.",
+  "dit": "On est perdus, Milo. Dis-le !",
+  "affiche": "On est perdus, Milo. Dis-le !",
   "silence": 0.3
  },
  {
@@ -23,8 +23,8 @@
  {
   "id": "a4",
   "qui": "M",
-  "dit": "T'entends ? Ça sonne.",
-  "affiche": "T'entends ? Ça sonne.",
+  "dit": "Écoute… Ça sonne.",
+  "affiche": "Écoute… Ça sonne.",
   "silence": 0.4
  },
  {
