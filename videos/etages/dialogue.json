@@ -1,0 +1,219 @@
+[
+ {
+  "id": "p1",
+  "qui": "L",
+  "dit": "Pourquoi il s'arrête ?",
+  "affiche": "Pourquoi il s'arrête ?",
+  "silence": 0.12
+ },
+ {
+  "id": "p2",
+  "qui": "M",
+  "dit": "Étage treize et demi ? Mais ça existe pas !",
+  "affiche": "Étage 13½ ? Mais ça existe pas !",
+  "silence": 0.12
+ },
+ {
+  "id": "p3",
+  "qui": "L",
+  "dit": "Appuie ! Vite !",
+  "affiche": "Appuie ! Vite !",
+  "silence": 0.2
+ },
+ {
+  "id": "p4",
+  "qui": "M",
+  "dit": "Ça marche plus !",
+  "affiche": "Ça marche plus !",
+  "silence": 0.45
+ },
+ {
+  "id": "r1",
+  "qui": "L",
+  "dit": "Attends… Mon grand-père m'a parlé de cet étage.",
+  "affiche": "Attends… Mon grand-père m'a parlé de cet étage.",
+  "silence": 0.2
+ },
+ {
+  "id": "r2",
+  "qui": "M",
+  "dit": "Et il a dit quoi ?",
+  "affiche": "Et il a dit quoi ?",
+  "silence": 0.25
+ },
+ {
+  "id": "r3",
+  "qui": "L",
+  "dit": "Qu'il faut jamais sortir de la cabine.",
+  "affiche": "Qu'il faut jamais sortir de la cabine.",
+  "silence": 0.2
+ },
+ {
+  "id": "r4",
+  "qui": "M",
+  "dit": "Pourquoi ?",
+  "affiche": "Pourquoi ?",
+  "silence": 0.3
+ },
+ {
+  "id": "r5",
+  "qui": "L",
+  "dit": "Parce que ceux qui sortent… ne reviennent jamais seuls.",
+  "affiche": "Parce que ceux qui sortent… ne reviennent jamais seuls.",
+  "silence": 0.35
+ },
+ {
+  "id": "r6",
+  "qui": "M",
+  "dit": "T'essaies de me faire peur ?",
+  "affiche": "T'essaies de me faire peur ?",
+  "silence": 1.75
+ },
+ {
+  "id": "c1",
+  "qui": "M",
+  "dit": "C'est quoi, cet endroit ?",
+  "affiche": "C'est quoi, cet endroit ?",
+  "silence": 0.3
+ },
+ {
+  "id": "c2",
+  "qui": "M",
+  "dit": "Y a des portes… même au plafond !",
+  "affiche": "Y a des portes… même au plafond !",
+  "silence": 0.25
+ },
+ {
+  "id": "c3",
+  "qui": "L",
+  "dit": "Milo… les lampes s'éteignent !",
+  "affiche": "Milo… les lampes s'éteignent !",
+  "silence": 2.3
+ },
+ {
+  "id": "d1",
+  "qui": "C",
+  "dit": "Milo ! Sors de là !",
+  "affiche": "Milo ! Sors de là !",
+  "silence": 0.25
+ },
+ {
+  "id": "d2",
+  "qui": "M",
+  "dit": "Lina ? Mais… t'es à côté de moi !",
+  "affiche": "Lina ? Mais… t'es à côté de moi !",
+  "silence": 0.15
+ },
+ {
+  "id": "d3",
+  "qui": "L",
+  "dit": "L'écoute pas ! C'est pas moi !",
+  "affiche": "L'écoute pas ! C'est pas moi !",
+  "silence": 0.2
+ },
+ {
+  "id": "d4",
+  "qui": "C",
+  "dit": "C'est elle, la copie ! Elle est montée avec toi !",
+  "affiche": "C'est elle, la copie ! Elle est montée avec toi !",
+  "silence": 0.15
+ },
+ {
+  "id": "d5",
+  "qui": "L",
+  "dit": "N'importe quoi ! Elle ment !",
+  "affiche": "N'importe quoi ! Elle ment !",
+  "silence": 0.2
+ },
+ {
+  "id": "d6",
+  "qui": "M",
+  "dit": "Stop ! Une question : comment s'appelle mon chien ?",
+  "affiche": "Stop ! Une question : comment s'appelle mon chien ?",
+  "silence": 0.35
+ },
+ {
+  "id": "d7",
+  "qui": "L",
+  "dit": "Biscuit !",
+  "affiche": "Biscuit !",
+  "silence": 0
+ },
+ {
+  "id": "d8",
+  "qui": "C",
+  "dit": "Biscuit !",
+  "affiche": "Biscuit !",
+  "silence": 0.45
+ },
+ {
+  "id": "d9",
+  "qui": "M",
+  "dit": "Oh non… Elles savent toutes les deux.",
+  "affiche": "Oh non… Elles savent toutes les deux.",
+  "silence": 0.3
+ },
+ {
+  "id": "e1",
+  "qui": "C",
+  "dit": "Regarde bien ses yeux.",
+  "affiche": "Regarde bien ses yeux.",
+  "silence": 0.35
+ },
+ {
+  "id": "e2",
+  "qui": "M",
+  "dit": "Quoi ? Ils sont normaux, ses yeux.",
+  "affiche": "Quoi ? Ils sont normaux, ses yeux.",
+  "silence": 0.25
+ },
+ {
+  "id": "e3",
+  "qui": "C",
+  "dit": "Attends que la lumière s'éteigne.",
+  "affiche": "Attends que la lumière s'éteigne.",
+  "silence": 2.0
+ },
+ {
+  "id": "e4",
+  "qui": "M",
+  "dit": "Lina… tes yeux !",
+  "affiche": "Lina… tes yeux !",
+  "silence": 0.3
+ },
+ {
+  "id": "e5",
+  "qui": "L",
+  "dit": "Quoi, mes yeux ?",
+  "affiche": "Quoi, mes yeux ?",
+  "silence": 0.4
+ },
+ {
+  "id": "f1",
+  "qui": "M",
+  "dit": "Les portes se referment !",
+  "affiche": "Les portes se referment !",
+  "silence": 0.15
+ },
+ {
+  "id": "f2",
+  "qui": "C",
+  "dit": "Vite ! Prends ma main !",
+  "affiche": "Vite ! Prends ma main !",
+  "silence": 0.12
+ },
+ {
+  "id": "f3",
+  "qui": "L",
+  "dit": "Non ! Reste avec moi !",
+  "affiche": "Non ! Reste avec moi !",
+  "silence": 0.2
+ },
+ {
+  "id": "f4",
+  "qui": "M",
+  "dit": "Je sors… ou je referme ?",
+  "affiche": "Je sors ou je referme ?",
+  "silence": 2.6
+ }
+]

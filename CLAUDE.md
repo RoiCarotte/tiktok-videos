@@ -33,10 +33,32 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 - Personnages, textes et nom à nous : ne jamais reprendre ceux d'une autre chaîne. Ne pas présenter une histoire inventée comme vraie.
 - Contrôler la voix en la retranscrivant avec Whisper (sherpa-onnx, modèle small) : Claude n'entend pas le son.
 
-## Essai « Les étages interdits » (27/12/2026)
-Demandé par le propriétaire, en plus des 10 vidéos. Ne pas faire d'autre épisode ni programmer celui-ci sans son accord écrit.
-Un ascenseur s'arrête à des étages qui n'existent pas ; chaque étage est un monde avec son piège. Milo (on voit par ses yeux), Lina, les Copies (doubles aux yeux qui brillent). Univers original.
-Sources dans `videos/etages/` : `voix_ep1.py` (voix), `scene.html` + `filme.mjs` (3D three.js, `node filme.mjs stills 1,5` puis `video`), `son.py` (mixage).
+## Série « Les étages interdits » (demandée par le propriétaire le 27/12/2026)
+**État : épisode 1 en attente de sa validation. Tant qu'il n'a pas écrit qu'il valide, le calendrier des « Règles fixes » reste valable et aucun épisode n'est programmé.**
+Une fois l'épisode 1 validé, cette série remplace les vidéos courtes. Elle fait aussi 10 vidéos par semaine :
+
+| Jour | Vidéos |
+|---|---|
+| Lundi | histoire A, se termine sur un choix |
+| Mardi | 2 vidéos : A avec le choix 1 et sa fin ; A avec le choix 2 et sa fin |
+| Mercredi | nouvelle histoire complète, sans choix |
+| Jeudi | histoire B, se termine sur un choix |
+| Vendredi | 2 vidéos : les deux fins de B |
+| Samedi | histoire C, se termine sur un choix |
+| Dimanche | 2 vidéos : les deux fins de C |
+
+- Épisodes de 1 à 2 minutes. Il regarde et valide toujours chaque vidéo avant programmation, en une fois pour la semaine.
+- Univers : un ascenseur s'arrête à des étages qui n'existent pas, chaque étage est un monde avec son piège. Milo (on voit par ses yeux), Lina, les Copies (doubles aux yeux qui brillent). Univers original, rien d'une autre chaîne.
+- Voix fixes : Lina = `voix/lina.wav`, Milo = `voix/milo.wav` (voix inventées par synthèse, choisies par lui). Une Copie a la voix de celui qu'elle copie, avec l'écho de `son.py`.
+- Nouveau personnage qui parle : pas à chaque épisode. Fille = voix de fille, garçon = voix de garçon, monstre = voix de monstre, avec la bonne intonation. L'inventer avec `inventer_voix.py` (description en français), garder le wav dans `voix/` et le réutiliser.
+- Tout garder dans `videos/etages/` pour aller plus vite : décors, personnages, voix, répliques, scripts.
+
+Fabriquer un épisode (dans `videos/etages/`, qui contient l'épisode 1 comme modèle) :
+1. `dialogue.json` : répliques (`id`, `qui`, `dit`, `affiche`, `silence`).
+2. `repliques.py` : enregistre et contrôle avec Whisper, environ 30 s par réplique. Il faut un venv avec `pip install qwen-tts sherpa-onnx soundfile` ; le modèle Qwen3-TTS (4,5 Go, libre) vient de huggingface.co, autorisé dans ses réglages. Ne pas le lancer deux fois en même temps (mémoire).
+3. `minutage.py` puis `son.py` : `temps.json`, `voix.pkl`, `son.wav`.
+4. `scene.html` : décors, personnages (`lina()`, `pose()`, `brasMilo()`) et liste `PLANS` (un plan par réplique). `npm i three@0.170`, puis `node filme.mjs stills 1,5`, regarder, puis `node filme.mjs video debut fin sortie.mp4` en deux moitiés en parallèle.
+5. Assembler avec ffmpeg (`concat -c copy`, `loudnorm=I=-14`), vérifier et envoyer.
 
 ## Bilan du dimanche
 Chiffre le plus important : temps moyen regardé divisé par la durée. Objectif : passer d'environ 20 % à 50 %. Comparer l'ancien et le nouveau format, avec et sans voix.
