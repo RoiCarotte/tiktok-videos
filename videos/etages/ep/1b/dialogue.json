@@ -1,0 +1,205 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Je sors !",
+  "affiche": "Je sors !",
+  "silence": 0.15
+ },
+ {
+  "id": "a2",
+  "qui": "L",
+  "dit": "Vite ! Prends ma main !",
+  "affiche": "Vite ! Prends ma main !",
+  "silence": 0.25
+ },
+ {
+  "id": "a3",
+  "qui": "C",
+  "dit": "Dommage… T'étais presque à moi.",
+  "affiche": "Dommage… T'étais presque à moi.",
+  "silence": 1.5
+ },
+ {
+  "id": "b1",
+  "qui": "M",
+  "dit": "C'était elle, la copie !",
+  "affiche": "C'était elle, la copie !",
+  "silence": 0.2
+ },
+ {
+  "id": "b2",
+  "qui": "L",
+  "dit": "Je te l'avais dit !",
+  "affiche": "Je te l'avais dit !",
+  "silence": 0.35
+ },
+ {
+  "id": "b21",
+  "qui": "M",
+  "dit": "Pardon… J'étais pas sûr.",
+  "affiche": "Pardon… J'étais pas sûr.",
+  "silence": 0.3
+ },
+ {
+  "id": "b3",
+  "qui": "M",
+  "dit": "Et maintenant, on sort comment ?",
+  "affiche": "Et maintenant, on sort comment ?",
+  "silence": 0.3
+ },
+ {
+  "id": "b4",
+  "qui": "L",
+  "dit": "Une de ces portes mène dehors. Une seule.",
+  "affiche": "Une de ces portes mène dehors. Une seule.",
+  "silence": 0.3
+ },
+ {
+  "id": "b5",
+  "qui": "M",
+  "dit": "Mais elles sont toutes pareilles !",
+  "affiche": "Mais elles sont toutes pareilles !",
+  "silence": 0.25
+ },
+ {
+  "id": "b51",
+  "qui": "L",
+  "dit": "Touche à aucune poignée, d'accord ?",
+  "affiche": "Touche à aucune poignée, d'accord ?",
+  "silence": 0.9
+ },
+ {
+  "id": "c1",
+  "qui": "M",
+  "dit": "Ça frappe… derrière toutes les portes !",
+  "affiche": "Ça frappe… derrière toutes les portes !",
+  "silence": 0.25
+ },
+ {
+  "id": "c2",
+  "qui": "L",
+  "dit": "N'ouvre pas ! C'est elles !",
+  "affiche": "N'ouvre pas ! C'est elles !",
+  "silence": 0.3
+ },
+ {
+  "id": "c3",
+  "qui": "M",
+  "dit": "Les lampes… Ça recommence !",
+  "affiche": "Les lampes… Ça recommence !",
+  "silence": 2.0
+ },
+ {
+  "id": "d1",
+  "qui": "C",
+  "dit": "Milo… Reste avec nous.",
+  "affiche": "Milo… Reste avec nous.",
+  "silence": 0.3
+ },
+ {
+  "id": "d2",
+  "qui": "M",
+  "dit": "Elles sont combien ?",
+  "affiche": "Elles sont combien ?",
+  "silence": 0.2
+ },
+ {
+  "id": "d3",
+  "qui": "L",
+  "dit": "Cours !",
+  "affiche": "Cours !",
+  "silence": 1.6
+ },
+ {
+  "id": "e1",
+  "qui": "M",
+  "dit": "Attends ! La porte au plafond !",
+  "affiche": "Attends ! La porte au plafond !",
+  "silence": 0.2
+ },
+ {
+  "id": "e2",
+  "qui": "L",
+  "dit": "Quoi, au plafond ?",
+  "affiche": "Quoi, au plafond ?",
+  "silence": 0.2
+ },
+ {
+  "id": "e3",
+  "qui": "M",
+  "dit": "C'est la seule où ça frappe pas !",
+  "affiche": "C'est la seule où ça frappe pas !",
+  "silence": 0.25
+ },
+ {
+  "id": "e4",
+  "qui": "L",
+  "dit": "T'es un génie ! Saute, je te tiens !",
+  "affiche": "T'es un génie ! Saute, je te tiens !",
+  "silence": 0.2
+ },
+ {
+  "id": "e41",
+  "qui": "M",
+  "dit": "Et toi, tu montes comment ?",
+  "affiche": "Et toi, tu montes comment ?",
+  "silence": 0.15
+ },
+ {
+  "id": "e42",
+  "qui": "L",
+  "dit": "Juste derrière toi ! Vas-y !",
+  "affiche": "Juste derrière toi ! Vas-y !",
+  "silence": 1.9
+ },
+ {
+  "id": "f1",
+  "qui": "M",
+  "dit": "On est… au rez-de-chaussée ?",
+  "affiche": "On est… au rez-de-chaussée ?",
+  "silence": 0.3
+ },
+ {
+  "id": "f2",
+  "qui": "L",
+  "dit": "On a réussi !",
+  "affiche": "On a réussi !",
+  "silence": 0.4
+ },
+ {
+  "id": "f3",
+  "qui": "L",
+  "dit": "Regarde mes yeux. Ils sont normaux ?",
+  "affiche": "Regarde mes yeux. Ils sont normaux ?",
+  "silence": 0.3
+ },
+ {
+  "id": "f4",
+  "qui": "M",
+  "dit": "Oui… Tout à fait normaux.",
+  "affiche": "Oui… Tout à fait normaux.",
+  "silence": 0.5
+ },
+ {
+  "id": "g1",
+  "qui": "L",
+  "dit": "Milo…",
+  "affiche": "Milo…",
+  "silence": 0.4
+ },
+ {
+  "id": "g2",
+  "qui": "M",
+  "dit": "Quoi ?",
+  "affiche": "Quoi ?",
+  "silence": 0.5
+ },
+ {
+  "id": "g3",
+  "qui": "L",
+  "dit": "Les tiens… Ils brillent.",
+  "affiche": "Les tiens… Ils brillent.",
+  "silence": 2.4
+ }
+]

@@ -1,0 +1,206 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Je referme !",
+  "affiche": "Je referme !",
+  "silence": 0.15
+ },
+ {
+  "id": "a2",
+  "qui": "C",
+  "dit": "Non ! Milo ! C'est moi, la vraie !",
+  "affiche": "Non ! Milo ! C'est moi, la vraie !",
+  "silence": 0.15
+ },
+ {
+  "id": "a3",
+  "qui": "M",
+  "dit": "Désolé…",
+  "affiche": "Désolé…",
+  "silence": 1.6
+ },
+ {
+  "id": "b1",
+  "qui": "L",
+  "dit": "Merci… T'as fait le bon choix.",
+  "affiche": "Merci… T'as fait le bon choix.",
+  "silence": 0.3
+ },
+ {
+  "id": "b2",
+  "qui": "M",
+  "dit": "Regarde ! On redescend !",
+  "affiche": "Regarde ! On redescend !",
+  "silence": 0.35
+ },
+ {
+  "id": "b3",
+  "qui": "L",
+  "dit": "Tu vois ? Tout va bien.",
+  "affiche": "Tu vois ? Tout va bien.",
+  "silence": 0.45
+ },
+ {
+  "id": "c1",
+  "qui": "M",
+  "dit": "Attends… C'est quoi, ce truc gravé sous les boutons ?",
+  "affiche": "Attends… C'est quoi, ce truc gravé sous les boutons ?",
+  "silence": 0.3
+ },
+ {
+  "id": "c2",
+  "qui": "M",
+  "dit": "Les copies ne savent pas dire treize.",
+  "affiche": "Les copies ne savent pas dire treize.",
+  "silence": 0.35
+ },
+ {
+  "id": "c3",
+  "qui": "L",
+  "dit": "Non ! Ne lis pas ça !",
+  "affiche": "Non ! Ne lis pas ça !",
+  "silence": 0.5
+ },
+ {
+  "id": "c4",
+  "qui": "L",
+  "dit": "Pourquoi tu me regardes comme ça ?",
+  "affiche": "Pourquoi tu me regardes comme ça ?",
+  "silence": 0.3
+ },
+ {
+  "id": "c5",
+  "qui": "M",
+  "dit": "Pour rien… Pour rien.",
+  "affiche": "Pour rien… Pour rien.",
+  "silence": 0.5
+ },
+ {
+  "id": "d1",
+  "qui": "M",
+  "dit": "Lina… Compte avec moi. Onze…",
+  "affiche": "Lina… Compte avec moi. Onze…",
+  "silence": 0.35
+ },
+ {
+  "id": "d2",
+  "qui": "L",
+  "dit": "Douze…",
+  "affiche": "Douze…",
+  "silence": 0.8
+ },
+ {
+  "id": "d3",
+  "qui": "M",
+  "dit": "Et après douze ?",
+  "affiche": "Et après douze ?",
+  "silence": 0.9
+ },
+ {
+  "id": "d4",
+  "qui": "C",
+  "dit": "Quatorze.",
+  "affiche": "Quatorze.",
+  "silence": 0.7,
+  "net": 1
+ },
+ {
+  "id": "e1",
+  "qui": "M",
+  "dit": "T'es pas Lina !",
+  "affiche": "T'es pas Lina !",
+  "silence": 0.3
+ },
+ {
+  "id": "e2",
+  "qui": "C",
+  "dit": "Trop tard, Milo.",
+  "affiche": "Trop tard, Milo.",
+  "silence": 0.35
+ },
+ {
+  "id": "e3",
+  "qui": "M",
+  "dit": "Remonte ! Remonte ! Étage treize et demi !",
+  "affiche": "Remonte ! Remonte ! Étage treize et demi !",
+  "silence": 1.9
+ },
+ {
+  "id": "f1",
+  "qui": "L",
+  "dit": "Milo ! Baisse-toi !",
+  "affiche": "Milo ! Baisse-toi !",
+  "silence": 0.2
+ },
+ {
+  "id": "f2",
+  "qui": "C",
+  "dit": "Non ! Pas le couloir ! Pas le couloir !",
+  "affiche": "Non ! Pas le couloir ! Pas le couloir !",
+  "silence": 1.0
+ },
+ {
+  "id": "f3",
+  "qui": "L",
+  "dit": "Ferme ! Vite, ferme !",
+  "affiche": "Ferme ! Vite, ferme !",
+  "silence": 1.0
+ },
+ {
+  "id": "g01",
+  "qui": "M",
+  "dit": "Elle est partie ?",
+  "affiche": "Elle est partie ?",
+  "silence": 0.25
+ },
+ {
+  "id": "g02",
+  "qui": "L",
+  "dit": "Oui. Enfin, je crois…",
+  "affiche": "Oui. Enfin, je crois…",
+  "silence": 0.5
+ },
+ {
+  "id": "g1",
+  "qui": "M",
+  "dit": "Allez… Dis le mot : treize.",
+  "affiche": "Allez… Dis le mot : treize.",
+  "silence": 0.3
+ },
+ {
+  "id": "g2",
+  "qui": "L",
+  "dit": "Treize ! Treize, treize, treize !",
+  "affiche": "Treize ! Treize, treize, treize !",
+  "silence": 0.3
+ },
+ {
+  "id": "g3",
+  "qui": "M",
+  "dit": "C'est bien toi…",
+  "affiche": "C'est bien toi…",
+  "silence": 0.3
+ },
+ {
+  "id": "g4",
+  "qui": "L",
+  "dit": "J'ai cru que t'allais me laisser là-bas !",
+  "affiche": "J'ai cru que t'allais me laisser là-bas !",
+  "silence": 0.25
+ },
+ {
+  "id": "g5",
+  "qui": "M",
+  "dit": "Jamais de la vie.",
+  "affiche": "Jamais de la vie.",
+  "silence": 0.5
+ },
+ {
+  "id": "g6",
+  "qui": "L",
+  "dit": "La prochaine fois… on prend l'escalier.",
+  "affiche": "La prochaine fois… on prend l'escalier.",
+  "silence": 2.0
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "id": "a1",
+  "qui": "L",
+  "dit": "On est perdus, Milo. Avoue-le.",
+  "affiche": "On est perdus, Milo. Avoue-le.",
+  "silence": 0.3
+ },
+ {
+  "id": "a2",
+  "qui": "M",
+  "dit": "Mais non. Le bus va passer.",
+  "affiche": "Mais non. Le bus va passer.",
+  "silence": 0.3
+ },
+ {
+  "id": "a3",
+  "qui": "L",
+  "dit": "À minuit ? Au milieu de nulle part ?",
+  "affiche": "À minuit ? Au milieu de nulle part ?",
+  "silence": 1.2
+ },
+ {
+  "id": "a4",
+  "qui": "M",
+  "dit": "T'entends ? Ça sonne.",
+  "affiche": "T'entends ? Ça sonne.",
+  "silence": 0.4
+ },
+ {
+  "id": "a5",
+  "qui": "L",
+  "dit": "Qui appelle ici, à cette heure ?",
+  "affiche": "Qui appelle ici, à cette heure ?",
+  "silence": 0.6
+ },
+ {
+  "id": "b1",
+  "qui": "L",
+  "dit": "Une cabine téléphonique ? Ça existe encore ?",
+  "affiche": "Une cabine téléphonique ? Ça existe encore ?",
+  "silence": 0.4
+ },
+ {
+  "id": "b2",
+  "qui": "M",
+  "dit": "Je réponds.",
+  "affiche": "Je réponds.",
+  "silence": 0.2
+ },
+ {
+  "id": "b3",
+  "qui": "L",
+  "dit": "Mais t'es fou ? Tu sais même pas qui c'est !",
+  "affiche": "Mais t'es fou ? Tu sais même pas qui c'est !",
+  "silence": 0.5
+ },
+ {
+  "id": "b4",
+  "qui": "M",
+  "dit": "Allô ?",
+  "affiche": "Allô ?",
+  "silence": 0.5
+ },
+ {
+  "id": "c1",
+  "qui": "T",
+  "dit": "Milo ? C'est moi. Enfin… c'est toi.",
+  "affiche": "Milo ? C'est moi. Enfin… c'est toi.",
+  "silence": 0.4
+ },
+ {
+  "id": "c2",
+  "qui": "M",
+  "dit": "Quoi ? Mais… c'est ma voix !",
+  "affiche": "Quoi ? Mais… c'est ma voix !",
+  "silence": 0.3
+ },
+ {
+  "id": "c3",
+  "qui": "T",
+  "dit": "Je t'appelle de dans cinq minutes. Écoute-moi bien.",
+  "affiche": "Je t'appelle de dans cinq minutes. Écoute-moi bien.",
+  "silence": 0.3
+ },
+ {
+  "id": "c31",
+  "qui": "M",
+  "dit": "De dans cinq minutes ? Ça veut rien dire !",
+  "affiche": "De dans cinq minutes ? Ça veut rien dire !",
+  "silence": 0.3
+ },
+ {
+  "id": "c4",
+  "qui": "M",
+  "dit": "C'est une blague ?",
+  "affiche": "C'est une blague ?",
+  "silence": 0.2
+ },
+ {
+  "id": "c5",
+  "qui": "T",
+  "dit": "J'aimerais bien.",
+  "affiche": "J'aimerais bien.",
+  "silence": 0.4
+ },
+ {
+  "id": "d1",
+  "qui": "T",
+  "dit": "Le lampadaire va clignoter deux fois. Maintenant.",
+  "affiche": "Le lampadaire va clignoter deux fois. Maintenant.",
+  "silence": 1.6
+ },
+ {
+  "id": "d2",
+  "qui": "L",
+  "dit": "Milo, le lampadaire !",
+  "affiche": "Milo, le lampadaire !",
+  "silence": 0.3
+ },
+ {
+  "id": "d3",
+  "qui": "T",
+  "dit": "Et là, Lina va dire : viens, on s'en va.",
+  "affiche": "Et là, Lina va dire : viens, on s'en va.",
+  "silence": 0.3
+ },
+ {
+  "id": "d4",
+  "qui": "L",
+  "dit": "Viens, on s'en va.",
+  "affiche": "Viens, on s'en va.",
+  "silence": 0.7
+ },
+ {
+  "id": "d5",
+  "qui": "M",
+  "dit": "Comment tu le savais ?",
+  "affiche": "Comment tu le savais ?",
+  "silence": 0.35
+ },
+ {
+  "id": "d6",
+  "qui": "T",
+  "dit": "Parce que je l'ai déjà vécu.",
+  "affiche": "Parce que je l'ai déjà vécu.",
+  "silence": 1.2
+ },
+ {
+  "id": "e1",
+  "qui": "L",
+  "dit": "Milo ! Le bus arrive !",
+  "affiche": "Milo ! Le bus arrive !",
+  "silence": 0.3
+ },
+ {
+  "id": "e2",
+  "qui": "T",
+  "dit": "Ne monte pas dans ce bus. Surtout pas.",
+  "affiche": "Ne monte pas dans ce bus. Surtout pas.",
+  "silence": 0.4
+ },
+ {
+  "id": "e3",
+  "qui": "L",
+  "dit": "Raccroche, on va le rater !",
+  "affiche": "Raccroche, on va le rater !",
+  "silence": 0.3
+ },
+ {
+  "id": "e31",
+  "qui": "M",
+  "dit": "Attends, Lina !",
+  "affiche": "Attends, Lina !",
+  "silence": 0.25
+ },
+ {
+  "id": "e4",
+  "qui": "T",
+  "dit": "Si tu montes, tu finis comme moi.",
+  "affiche": "Si tu montes, tu finis comme moi.",
+  "silence": 0.4
+ },
+ {
+  "id": "e5",
+  "qui": "M",
+  "dit": "Je monte… ou je l'écoute ?",
+  "affiche": "Je monte… ou je l'écoute ?",
+  "silence": 2.6
+ }
+]

@@ -1,0 +1,233 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Lina… Les lumières viennent de s'éteindre.",
+  "affiche": "Lina… Les lumières viennent de s'éteindre.",
+  "silence": 0.25
+ },
+ {
+  "id": "a2",
+  "qui": "L",
+  "dit": "Normal. L'aquarium a fermé il y a une heure.",
+  "affiche": "Normal. L'aquarium a fermé il y a une heure.",
+  "silence": 0.25
+ },
+ {
+  "id": "a3",
+  "qui": "M",
+  "dit": "Quoi ? On est enfermés ?",
+  "affiche": "Quoi ? On est enfermés ?",
+  "silence": 0.3
+ },
+ {
+  "id": "a4",
+  "qui": "L",
+  "dit": "Relax. On est tout seuls avec des poissons.",
+  "affiche": "Relax. On est tout seuls avec des poissons.",
+  "silence": 0.9
+ },
+ {
+  "id": "a5",
+  "qui": "M",
+  "dit": "Alors pourquoi ils partent tous en courant ?",
+  "affiche": "Alors pourquoi ils partent tous en courant ?",
+  "silence": 0.25
+ },
+ {
+  "id": "a6",
+  "qui": "L",
+  "dit": "Les poissons, ça court pas, Milo.",
+  "affiche": "Les poissons, ça court pas, Milo.",
+  "silence": 0.9
+ },
+ {
+  "id": "b1",
+  "qui": "M",
+  "dit": "Attends… Y a quelque chose, derrière la vitre.",
+  "affiche": "Attends… Y a quelque chose, derrière la vitre.",
+  "silence": 0.3
+ },
+ {
+  "id": "b2",
+  "qui": "L",
+  "dit": "C'est juste un gros rocher.",
+  "affiche": "C'est juste un gros rocher.",
+  "silence": 0.35
+ },
+ {
+  "id": "b3",
+  "qui": "M",
+  "dit": "Touche pas la vitre !",
+  "affiche": "Touche pas la vitre !",
+  "silence": 0.35
+ },
+ {
+  "id": "b4",
+  "qui": "L",
+  "dit": "Elle est froide… et elle respire.",
+  "affiche": "Elle est froide… et elle respire.",
+  "silence": 0.25
+ },
+ {
+  "id": "b5",
+  "qui": "M",
+  "dit": "Comment ça, elle respire ?",
+  "affiche": "Comment ça, elle respire ?",
+  "silence": 1.7
+ },
+ {
+  "id": "c1",
+  "qui": "G",
+  "dit": "Qui ose me réveiller ?",
+  "affiche": "Qui ose me réveiller ?",
+  "silence": 0.35
+ },
+ {
+  "id": "c2",
+  "qui": "L",
+  "dit": "C'est lui !",
+  "affiche": "C'est lui !",
+  "silence": 0.25
+ },
+ {
+  "id": "c3",
+  "qui": "M",
+  "dit": "Merci, Lina. Vraiment, merci.",
+  "affiche": "Merci, Lina. Vraiment, merci.",
+  "silence": 0.35
+ },
+ {
+  "id": "c4",
+  "qui": "G",
+  "dit": "Une énigme. Si vous vous trompez, je casse la vitre.",
+  "affiche": "Une énigme. Si vous vous trompez, je casse la vitre.",
+  "silence": 0.3
+ },
+ {
+  "id": "c5",
+  "qui": "M",
+  "dit": "Et nous, on devient quoi ?",
+  "affiche": "Et nous, on devient quoi ?",
+  "silence": 0.4
+ },
+ {
+  "id": "c6",
+  "qui": "G",
+  "dit": "Mon dîner.",
+  "affiche": "Mon dîner.",
+  "silence": 0.6
+ },
+ {
+  "id": "d1",
+  "qui": "G",
+  "dit": "Je plonge avec vous dans l'eau, mais je ne suis jamais mouillée. Qui suis-je ?",
+  "affiche": "Je plonge avec vous dans l'eau, mais je ne suis jamais mouillée. Qui suis-je ?",
+  "silence": 0.4
+ },
+ {
+  "id": "d2",
+  "qui": "L",
+  "dit": "Un poisson !",
+  "affiche": "Un poisson !",
+  "silence": 0.1
+ },
+ {
+  "id": "d3",
+  "qui": "M",
+  "dit": "Chut ! Elle a rien dit ! Elle réfléchit !",
+  "affiche": "Chut ! Elle a rien dit ! Elle réfléchit !",
+  "silence": 0.3
+ },
+ {
+  "id": "d4",
+  "qui": "G",
+  "dit": "Dix secondes.",
+  "affiche": "Dix secondes.",
+  "silence": 0.3
+ },
+ {
+  "id": "d5",
+  "qui": "L",
+  "dit": "Une bouée ? Un parapluie ?",
+  "affiche": "Une bouée ? Un parapluie ?",
+  "silence": 0.25
+ },
+ {
+  "id": "d6",
+  "qui": "M",
+  "dit": "Attends… Regarde par terre.",
+  "affiche": "Attends… Regarde par terre.",
+  "silence": 0.3
+ },
+ {
+  "id": "d7",
+  "qui": "L",
+  "dit": "Quoi, par terre ?",
+  "affiche": "Quoi, par terre ?",
+  "silence": 0.3
+ },
+ {
+  "id": "d8",
+  "qui": "M",
+  "dit": "L'ombre ! C'est notre ombre !",
+  "affiche": "L'ombre ! C'est notre ombre !",
+  "silence": 1.3
+ },
+ {
+  "id": "e1",
+  "qui": "G",
+  "dit": "Bien joué, petit.",
+  "affiche": "Bien joué, petit.",
+  "silence": 0.3
+ },
+ {
+  "id": "e2",
+  "qui": "L",
+  "dit": "On l'a eu ! On l'a eu !",
+  "affiche": "On l'a eu ! On l'a eu !",
+  "silence": 0.3
+ },
+ {
+  "id": "e3",
+  "qui": "G",
+  "dit": "Partez. Mais je garde un souvenir.",
+  "affiche": "Partez. Mais je garde un souvenir.",
+  "silence": 1.2
+ },
+ {
+  "id": "e4",
+  "qui": "M",
+  "dit": "Quel souvenir ?",
+  "affiche": "Quel souvenir ?",
+  "silence": 0.25
+ },
+ {
+  "id": "e5",
+  "qui": "L",
+  "dit": "J'en sais rien, et je veux pas savoir !",
+  "affiche": "J'en sais rien, et je veux pas savoir !",
+  "silence": 0.6
+ },
+ {
+  "id": "e7",
+  "qui": "L",
+  "dit": "Euh… Milo ?",
+  "affiche": "Euh… Milo ?",
+  "silence": 0.35
+ },
+ {
+  "id": "e8",
+  "qui": "M",
+  "dit": "Quoi encore ?",
+  "affiche": "Quoi encore ?",
+  "silence": 0.4
+ },
+ {
+  "id": "e9",
+  "qui": "L",
+  "dit": "Elle est où, ton ombre ?",
+  "affiche": "Elle est où, ton ombre ?",
+  "silence": 2.4
+ }
+]

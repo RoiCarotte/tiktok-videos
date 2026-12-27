@@ -1,0 +1,198 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Le train ! Saute dedans !",
+  "affiche": "Le train ! Saute dedans !",
+  "silence": 0.3
+ },
+ {
+  "id": "a2",
+  "qui": "L",
+  "dit": "Comment ça démarre, ce truc ?",
+  "affiche": "Comment ça démarre, ce truc ?",
+  "silence": 0.25
+ },
+ {
+  "id": "a3",
+  "qui": "M",
+  "dit": "Le gros bouton rouge !",
+  "affiche": "Le gros bouton rouge !",
+  "silence": 0.9
+ },
+ {
+  "id": "a4",
+  "qui": "L",
+  "dit": "Ça roule ! Ça roule !",
+  "affiche": "Ça roule ! Ça roule !",
+  "silence": 0.6
+ },
+ {
+  "id": "a5",
+  "qui": "M",
+  "dit": "Elle est où, la marche arrière ?",
+  "affiche": "Elle est où, la marche arrière ?",
+  "silence": 0.2
+ },
+ {
+  "id": "a6",
+  "qui": "L",
+  "dit": "On s'en fiche, de la marche arrière !",
+  "affiche": "On s'en fiche, de la marche arrière !",
+  "silence": 0.5
+ },
+ {
+  "id": "b1",
+  "qui": "N",
+  "dit": "Revenez, mes petits jouets !",
+  "affiche": "Revenez, mes petits jouets !",
+  "silence": 0.35
+ },
+ {
+  "id": "b2",
+  "qui": "M",
+  "dit": "Il nous court après ! Plus vite !",
+  "affiche": "Il nous court après ! Plus vite !",
+  "silence": 0.3
+ },
+ {
+  "id": "b3",
+  "qui": "L",
+  "dit": "C'est un jouet, Milo ! Il va à la vitesse d'un jouet !",
+  "affiche": "C'est un jouet, Milo ! Il va à la vitesse d'un jouet !",
+  "silence": 0.4
+ },
+ {
+  "id": "b4",
+  "qui": "M",
+  "dit": "Attention, le tunnel !",
+  "affiche": "Attention, le tunnel !",
+  "silence": 1.5
+ },
+ {
+  "id": "b5",
+  "qui": "L",
+  "dit": "On l'a semé ?",
+  "affiche": "On l'a semé ?",
+  "silence": 0.8
+ },
+ {
+  "id": "b6",
+  "qui": "N",
+  "dit": "Coucou.",
+  "affiche": "Coucou.",
+  "silence": 0.8
+ },
+ {
+  "id": "b7",
+  "qui": "L",
+  "dit": "Il est devant nous !",
+  "affiche": "Il est devant nous !",
+  "silence": 0.3
+ },
+ {
+  "id": "c1",
+  "qui": "M",
+  "dit": "Accélère ! Accélère !",
+  "affiche": "Accélère ! Accélère !",
+  "silence": 0.2
+ },
+ {
+  "id": "c11",
+  "qui": "L",
+  "dit": "Je suis à fond !",
+  "affiche": "Je suis à fond !",
+  "silence": 0.3
+ },
+ {
+  "id": "c2",
+  "qui": "L",
+  "dit": "Milo… Y a plus de rails !",
+  "affiche": "Milo… Y a plus de rails !",
+  "silence": 0.3
+ },
+ {
+  "id": "c3",
+  "qui": "M",
+  "dit": "Accroche-toi !",
+  "affiche": "Accroche-toi !",
+  "silence": 1.6
+ },
+ {
+  "id": "c4",
+  "qui": "L",
+  "dit": "On vole ! On vole !",
+  "affiche": "On vole ! On vole !",
+  "silence": 2.0
+ },
+ {
+  "id": "c5",
+  "qui": "M",
+  "dit": "La porte ! Droit dessous !",
+  "affiche": "La porte ! Droit dessous !",
+  "silence": 1.3
+ },
+ {
+  "id": "d1",
+  "qui": "L",
+  "dit": "On est passés ! On est passés !",
+  "affiche": "On est passés ! On est passés !",
+  "silence": 0.3
+ },
+ {
+  "id": "d2",
+  "qui": "N",
+  "dit": "Vous reviendrez jouer…",
+  "affiche": "Vous reviendrez jouer…",
+  "silence": 1.0
+ },
+ {
+  "id": "d3",
+  "qui": "M",
+  "dit": "C'est bon… On est sauvés.",
+  "affiche": "C'est bon… On est sauvés.",
+  "silence": 0.4
+ },
+ {
+  "id": "d4",
+  "qui": "L",
+  "dit": "Plus jamais je monte dans un train.",
+  "affiche": "Plus jamais je monte dans un train.",
+  "silence": 1.0
+ },
+ {
+  "id": "e1",
+  "qui": "M",
+  "dit": "Euh… Lina ?",
+  "affiche": "Euh… Lina ?",
+  "silence": 0.35
+ },
+ {
+  "id": "e2",
+  "qui": "L",
+  "dit": "Quoi ?",
+  "affiche": "Quoi ?",
+  "silence": 0.35
+ },
+ {
+  "id": "e3",
+  "qui": "M",
+  "dit": "Pourquoi le couloir est si grand ?",
+  "affiche": "Pourquoi le couloir est si grand ?",
+  "silence": 0.7
+ },
+ {
+  "id": "e4",
+  "qui": "L",
+  "dit": "Oh non… On est toujours tout petits.",
+  "affiche": "Oh non… On est toujours tout petits.",
+  "silence": 0.7
+ },
+ {
+  "id": "e5",
+  "qui": "M",
+  "dit": "Et c'est quoi, ce gros truc poilu ?",
+  "affiche": "Et c'est quoi, ce gros truc poilu ?",
+  "silence": 2.4
+ }
+]

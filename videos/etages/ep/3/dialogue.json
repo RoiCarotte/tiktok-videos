@@ -1,0 +1,177 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Lina ! Réveille-toi !",
+  "affiche": "Lina ! Réveille-toi !",
+  "silence": 0.3
+ },
+ {
+  "id": "a2",
+  "qui": "L",
+  "dit": "Hein ? On est où, là ?",
+  "affiche": "Hein ? On est où, là ?",
+  "silence": 0.3
+ },
+ {
+  "id": "a3",
+  "qui": "M",
+  "dit": "Dans une chambre. Mais regarde la taille du lit !",
+  "affiche": "Dans une chambre. Mais regarde la taille du lit !",
+  "silence": 1.2
+ },
+ {
+  "id": "a4",
+  "qui": "L",
+  "dit": "Waouh… C'est une chambre de géant !",
+  "affiche": "Waouh… C'est une chambre de géant !",
+  "silence": 0.3
+ },
+ {
+  "id": "a5",
+  "qui": "M",
+  "dit": "Ou alors… c'est nous qui sommes tout petits.",
+  "affiche": "Ou alors… c'est nous qui sommes tout petits.",
+  "silence": 0.5
+ },
+ {
+  "id": "a6",
+  "qui": "L",
+  "dit": "Me dis pas ça.",
+  "affiche": "Me dis pas ça.",
+  "silence": 0.4
+ },
+ {
+  "id": "b1",
+  "qui": "L",
+  "dit": "Milo… Y a des poupées partout.",
+  "affiche": "Milo… Y a des poupées partout.",
+  "silence": 0.35
+ },
+ {
+  "id": "b2",
+  "qui": "M",
+  "dit": "Des dizaines. Bien rangées, l'une à côté de l'autre.",
+  "affiche": "Des dizaines. Bien rangées, l'une à côté de l'autre.",
+  "silence": 0.4
+ },
+ {
+  "id": "b3",
+  "qui": "L",
+  "dit": "Celle-là vient de cligner des yeux.",
+  "affiche": "Celle-là vient de cligner des yeux.",
+  "silence": 0.3
+ },
+ {
+  "id": "b4",
+  "qui": "M",
+  "dit": "T'as rêvé.",
+  "affiche": "T'as rêvé.",
+  "silence": 0.25
+ },
+ {
+  "id": "b5",
+  "qui": "L",
+  "dit": "Non. Elle essaie de nous dire quelque chose.",
+  "affiche": "Non. Elle essaie de nous dire quelque chose.",
+  "silence": 1.4
+ },
+ {
+  "id": "c1",
+  "qui": "M",
+  "dit": "C'était quoi, ce bruit ?",
+  "affiche": "C'était quoi, ce bruit ?",
+  "silence": 1.4
+ },
+ {
+  "id": "c2",
+  "qui": "N",
+  "dit": "Oh ! Des nouveaux jouets !",
+  "affiche": "Oh ! Des nouveaux jouets !",
+  "silence": 0.35
+ },
+ {
+  "id": "c3",
+  "qui": "L",
+  "dit": "Un ours en peluche… géant !",
+  "affiche": "Un ours en peluche… géant !",
+  "silence": 0.25
+ },
+ {
+  "id": "c4",
+  "qui": "N",
+  "dit": "N'ayez pas peur. Je prends toujours soin de mes jouets.",
+  "affiche": "N'ayez pas peur. Je prends toujours soin de mes jouets.",
+  "silence": 0.3
+ },
+ {
+  "id": "c5",
+  "qui": "M",
+  "dit": "On n'est pas des jouets !",
+  "affiche": "On n'est pas des jouets !",
+  "silence": 0.4
+ },
+ {
+  "id": "c6",
+  "qui": "N",
+  "dit": "C'est ce qu'elles disaient toutes. Au début.",
+  "affiche": "C'est ce qu'elles disaient toutes. Au début.",
+  "silence": 0.5
+ },
+ {
+  "id": "c7",
+  "qui": "M",
+  "dit": "Elles ? Tu veux dire… les poupées ?",
+  "affiche": "Elles ? Tu veux dire… les poupées ?",
+  "silence": 0.35
+ },
+ {
+  "id": "c8",
+  "qui": "N",
+  "dit": "On va jouer à cache-cache. Je compte jusqu'à trois.",
+  "affiche": "On va jouer à cache-cache. Je compte jusqu'à trois.",
+  "silence": 0.8
+ },
+ {
+  "id": "d1",
+  "qui": "L",
+  "dit": "La porte ! Elle est à l'autre bout !",
+  "affiche": "La porte ! Elle est à l'autre bout !",
+  "silence": 0.2
+ },
+ {
+  "id": "d2",
+  "qui": "M",
+  "dit": "Sous le lit ! On se cache sous le lit !",
+  "affiche": "Sous le lit ! On se cache sous le lit !",
+  "silence": 0.2
+ },
+ {
+  "id": "d3",
+  "qui": "L",
+  "dit": "Non ! Le petit train ! Il roule jusqu'à la porte !",
+  "affiche": "Non ! Le petit train ! Il roule jusqu'à la porte !",
+  "silence": 0.35
+ },
+ {
+  "id": "d4",
+  "qui": "N",
+  "dit": "Un… Deux…",
+  "affiche": "Un… Deux…",
+  "silence": 0.3
+ },
+ {
+  "id": "d5",
+  "qui": "L",
+  "dit": "Il compte ! Décide-toi, Milo !",
+  "affiche": "Il compte ! Décide-toi, Milo !",
+  "silence": 0.25
+ },
+ {
+  "id": "d6",
+  "qui": "M",
+  "dit": "Sous le lit… ou dans le train ?",
+  "affiche": "Sous le lit… ou dans le train ?",
+  "silence": 2.6
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Sous le lit ! Baisse-toi !",
+  "affiche": "Sous le lit ! Baisse-toi !",
+  "silence": 0.5
+ },
+ {
+  "id": "a2",
+  "qui": "L",
+  "dit": "Il fait tout noir, là-dessous…",
+  "affiche": "Il fait tout noir, là-dessous…",
+  "silence": 0.5
+ },
+ {
+  "id": "a3",
+  "qui": "P",
+  "dit": "Chut ! Il entend tout.",
+  "affiche": "Chut ! Il entend tout.",
+  "silence": 0.4
+ },
+ {
+  "id": "a4",
+  "qui": "M",
+  "dit": "Qui a parlé ?",
+  "affiche": "Qui a parlé ?",
+  "silence": 0.3
+ },
+ {
+  "id": "a5",
+  "qui": "P",
+  "dit": "Moi. Nina. Je suis là depuis trois ans.",
+  "affiche": "Moi. Nina. Je suis là depuis trois ans.",
+  "silence": 0.35
+ },
+ {
+  "id": "a6",
+  "qui": "L",
+  "dit": "Mais… t'es une poupée ?",
+  "affiche": "Mais… t'es une poupée ?",
+  "silence": 0.3
+ },
+ {
+  "id": "a7",
+  "qui": "P",
+  "dit": "Pas avant, non.",
+  "affiche": "Pas avant, non.",
+  "silence": 0.6
+ },
+ {
+  "id": "a8",
+  "qui": "L",
+  "dit": "Milo… Les poupées, c'étaient des enfants.",
+  "affiche": "Milo… Les poupées, c'étaient des enfants.",
+  "silence": 0.6
+ },
+ {
+  "id": "b1",
+  "qui": "N",
+  "dit": "Où sont mes nouveaux jouets ?",
+  "affiche": "Où sont mes nouveaux jouets ?",
+  "silence": 0.7
+ },
+ {
+  "id": "b2",
+  "qui": "L",
+  "dit": "Comment on sort d'ici ?",
+  "affiche": "Comment on sort d'ici ?",
+  "silence": 0.25
+ },
+ {
+  "id": "b3",
+  "qui": "P",
+  "dit": "Il a un fil qui dépasse, dans le dos. Personne n'a jamais osé tirer dessus.",
+  "affiche": "Il a un fil qui dépasse, dans le dos. Personne n'a jamais osé tirer dessus.",
+  "silence": 0.4
+ },
+ {
+  "id": "b4",
+  "qui": "M",
+  "dit": "Moi, j'ose.",
+  "affiche": "Moi, j'ose.",
+  "silence": 0.3
+ },
+ {
+  "id": "b5",
+  "qui": "L",
+  "dit": "T'es fou ? Il est grand comme un immeuble !",
+  "affiche": "T'es fou ? Il est grand comme un immeuble !",
+  "silence": 0.3
+ },
+ {
+  "id": "b6",
+  "qui": "M",
+  "dit": "Justement. Il me verra pas arriver.",
+  "affiche": "Justement. Il me verra pas arriver.",
+  "silence": 1.4
+ },
+ {
+  "id": "c1",
+  "qui": "N",
+  "dit": "Je te sens, petit jouet !",
+  "affiche": "Je te sens, petit jouet !",
+  "silence": 0.3
+ },
+ {
+  "id": "c2",
+  "qui": "M",
+  "dit": "J'ai le fil ! J'ai le fil !",
+  "affiche": "J'ai le fil ! J'ai le fil !",
+  "silence": 0.3
+ },
+ {
+  "id": "c3",
+  "qui": "L",
+  "dit": "Tire, Milo ! Tire !",
+  "affiche": "Tire, Milo ! Tire !",
+  "silence": 1.0
+ },
+ {
+  "id": "c4",
+  "qui": "N",
+  "dit": "Non ! Pas le fil ! Pas le fil !",
+  "affiche": "Non ! Pas le fil ! Pas le fil !",
+  "silence": 2.0
+ },
+ {
+  "id": "d1",
+  "qui": "P",
+  "dit": "Mes mains… Je redeviens moi !",
+  "affiche": "Mes mains… Je redeviens moi !",
+  "silence": 0.3
+ },
+ {
+  "id": "d2",
+  "qui": "M",
+  "dit": "Tout le monde retrouve sa taille !",
+  "affiche": "Tout le monde retrouve sa taille !",
+  "silence": 0.5
+ },
+ {
+  "id": "d3",
+  "qui": "L",
+  "dit": "Nina, tu viens ?",
+  "affiche": "Nina, tu viens ?",
+  "silence": 0.3
+ },
+ {
+  "id": "d4",
+  "qui": "P",
+  "dit": "Ça fait trois ans que j'attends ça.",
+  "affiche": "Ça fait trois ans que j'attends ça.",
+  "silence": 1.0
+ },
+ {
+  "id": "e1",
+  "qui": "M",
+  "dit": "Et l'ours, il est où ?",
+  "affiche": "Et l'ours, il est où ?",
+  "silence": 0.3
+ },
+ {
+  "id": "e2",
+  "qui": "L",
+  "dit": "C'est plus qu'un petit nounours, maintenant.",
+  "affiche": "C'est plus qu'un petit nounours, maintenant.",
+  "silence": 0.4
+ },
+ {
+  "id": "e3",
+  "qui": "M",
+  "dit": "Tu l'as laissé là-bas, hein ?",
+  "affiche": "Tu l'as laissé là-bas, hein ?",
+  "silence": 0.4
+ },
+ {
+  "id": "e4",
+  "qui": "L",
+  "dit": "Ben… Il était mignon.",
+  "affiche": "Ben… Il était mignon.",
+  "silence": 0.7
+ },
+ {
+  "id": "e5",
+  "qui": "N",
+  "dit": "Un… Deux… Trois…",
+  "affiche": "Un… Deux… Trois…",
+  "silence": 2.2
+ }
+]

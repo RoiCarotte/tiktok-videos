@@ -1,0 +1,177 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Je raccroche ! On monte !",
+  "affiche": "Je raccroche ! On monte !",
+  "silence": 0.5
+ },
+ {
+  "id": "a2",
+  "qui": "L",
+  "dit": "Enfin ! Allez, viens !",
+  "affiche": "Enfin ! Allez, viens !",
+  "silence": 1.2
+ },
+ {
+  "id": "a3",
+  "qui": "M",
+  "dit": "C'était sûrement une blague.",
+  "affiche": "C'était sûrement une blague.",
+  "silence": 0.3
+ },
+ {
+  "id": "a4",
+  "qui": "L",
+  "dit": "Une blague avec ta voix ?",
+  "affiche": "Une blague avec ta voix ?",
+  "silence": 0.5
+ },
+ {
+  "id": "a5",
+  "qui": "M",
+  "dit": "Bizarre… On est tout seuls, dans ce bus.",
+  "affiche": "Bizarre… On est tout seuls, dans ce bus.",
+  "silence": 0.4
+ },
+ {
+  "id": "a6",
+  "qui": "L",
+  "dit": "Euh… Y a personne au volant non plus.",
+  "affiche": "Euh… Y a personne au volant non plus.",
+  "silence": 0.3
+ },
+ {
+  "id": "a7",
+  "qui": "M",
+  "dit": "Comment ça, personne ?",
+  "affiche": "Comment ça, personne ?",
+  "silence": 1.0
+ },
+ {
+  "id": "b1",
+  "qui": "M",
+  "dit": "Arrête le bus ! Appuie !",
+  "affiche": "Arrête le bus ! Appuie !",
+  "silence": 0.3
+ },
+ {
+  "id": "b2",
+  "qui": "L",
+  "dit": "J'appuie, j'appuie !",
+  "affiche": "J'appuie, j'appuie !",
+  "silence": 1.4
+ },
+ {
+  "id": "b3",
+  "qui": "M",
+  "dit": "Il s'arrête. On descend !",
+  "affiche": "Il s'arrête. On descend !",
+  "silence": 1.2
+ },
+ {
+  "id": "b4",
+  "qui": "L",
+  "dit": "Milo… C'est le même arrêt.",
+  "affiche": "Milo… C'est le même arrêt.",
+  "silence": 0.5
+ },
+ {
+  "id": "b5",
+  "qui": "M",
+  "dit": "Le même lampadaire. La même cabine…",
+  "affiche": "Le même lampadaire. La même cabine…",
+  "silence": 0.6
+ },
+ {
+  "id": "b6",
+  "qui": "L",
+  "dit": "On a tourné en rond ?",
+  "affiche": "On a tourné en rond ?",
+  "silence": 0.4
+ },
+ {
+  "id": "b7",
+  "qui": "M",
+  "dit": "Regarde ma montre. Elle a reculé de cinq minutes.",
+  "affiche": "Regarde ma montre. Elle a reculé de cinq minutes.",
+  "silence": 0.7
+ },
+ {
+  "id": "b8",
+  "qui": "L",
+  "dit": "Il est minuit moins cinq. Encore.",
+  "affiche": "Il est minuit moins cinq. Encore.",
+  "silence": 0.6
+ },
+ {
+  "id": "c1",
+  "qui": "L",
+  "dit": "Alors là-bas, y a un autre toi… qui attend le bus.",
+  "affiche": "Alors là-bas, y a un autre toi… qui attend le bus.",
+  "silence": 0.5
+ },
+ {
+  "id": "c2",
+  "qui": "M",
+  "dit": "Il faut que je le prévienne !",
+  "affiche": "Il faut que je le prévienne !",
+  "silence": 0.4
+ },
+ {
+  "id": "c3",
+  "qui": "L",
+  "dit": "Mais comment ?",
+  "affiche": "Mais comment ?",
+  "silence": 0.4
+ },
+ {
+  "id": "c4",
+  "qui": "M",
+  "dit": "Le téléphone.",
+  "affiche": "Le téléphone.",
+  "silence": 1.4
+ },
+ {
+  "id": "c5",
+  "qui": "L",
+  "dit": "Vas-y. Compose ton numéro.",
+  "affiche": "Vas-y. Compose ton numéro.",
+  "silence": 1.2
+ },
+ {
+  "id": "d1",
+  "qui": "T",
+  "dit": "Allô ?",
+  "affiche": "Allô ?",
+  "silence": 0.6
+ },
+ {
+  "id": "d2",
+  "qui": "M",
+  "dit": "Milo ? C'est moi. Enfin… c'est toi.",
+  "affiche": "Milo ? C'est moi. Enfin… c'est toi.",
+  "silence": 0.5
+ },
+ {
+  "id": "d3",
+  "qui": "T",
+  "dit": "Quoi ? Mais… c'est ma voix !",
+  "affiche": "Quoi ? Mais… c'est ma voix !",
+  "silence": 0.5
+ },
+ {
+  "id": "d4",
+  "qui": "L",
+  "dit": "Attends… T'as déjà dit cette phrase.",
+  "affiche": "Attends… T'as déjà dit cette phrase.",
+  "silence": 0.5
+ },
+ {
+  "id": "d5",
+  "qui": "M",
+  "dit": "Et si on faisait ça depuis toujours ?",
+  "affiche": "Et si on faisait ça depuis toujours ?",
+  "silence": 2.4
+ }
+]

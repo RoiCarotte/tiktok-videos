@@ -1,0 +1,205 @@
+[
+ {
+  "id": "a1",
+  "qui": "M",
+  "dit": "Je t'écoute.",
+  "affiche": "Je t'écoute.",
+  "silence": 0.3
+ },
+ {
+  "id": "a2",
+  "qui": "L",
+  "dit": "Milo, le bus s'en va !",
+  "affiche": "Milo, le bus s'en va !",
+  "silence": 1.2
+ },
+ {
+  "id": "a3",
+  "qui": "T",
+  "dit": "Bien. Maintenant, regarde le pont.",
+  "affiche": "Bien. Maintenant, regarde le pont.",
+  "silence": 0.4
+ },
+ {
+  "id": "a4",
+  "qui": "M",
+  "dit": "Quel pont ?",
+  "affiche": "Quel pont ?",
+  "silence": 0.2
+ },
+ {
+  "id": "a5",
+  "qui": "L",
+  "dit": "Milo… Y a plus de pont !",
+  "affiche": "Milo… Y a plus de pont !",
+  "silence": 1.4
+ },
+ {
+  "id": "a6",
+  "qui": "L",
+  "dit": "Le bus… Il a disparu dans le vide.",
+  "affiche": "Le bus… Il a disparu dans le vide.",
+  "silence": 0.4
+ },
+ {
+  "id": "a7",
+  "qui": "M",
+  "dit": "On aurait dû être dedans.",
+  "affiche": "On aurait dû être dedans.",
+  "silence": 0.5
+ },
+ {
+  "id": "a8",
+  "qui": "T",
+  "dit": "Je t'avais prévenu.",
+  "affiche": "Je t'avais prévenu.",
+  "silence": 0.6
+ },
+ {
+  "id": "a9",
+  "qui": "L",
+  "dit": "C'est qui, au téléphone ?",
+  "affiche": "C'est qui, au téléphone ?",
+  "silence": 0.25
+ },
+ {
+  "id": "a10",
+  "qui": "M",
+  "dit": "C'est moi.",
+  "affiche": "C'est moi.",
+  "silence": 0.7
+ },
+ {
+  "id": "b1",
+  "qui": "T",
+  "dit": "Il reste un chemin. Suis les lampadaires qui s'allument.",
+  "affiche": "Il reste un chemin. Suis les lampadaires qui s'allument.",
+  "silence": 0.5
+ },
+ {
+  "id": "b2",
+  "qui": "L",
+  "dit": "Là ! Y en a un qui s'allume !",
+  "affiche": "Là ! Y en a un qui s'allume !",
+  "silence": 0.3
+ },
+ {
+  "id": "b3",
+  "qui": "T",
+  "dit": "Tu as une minute. Après, la route s'efface.",
+  "affiche": "Tu as une minute. Après, la route s'efface.",
+  "silence": 0.5
+ },
+ {
+  "id": "b4",
+  "qui": "M",
+  "dit": "Attends ! Et toi ?",
+  "affiche": "Attends ! Et toi ?",
+  "silence": 0.4
+ },
+ {
+  "id": "b5",
+  "qui": "T",
+  "dit": "Moi, je suis déjà toi. Cours !",
+  "affiche": "Moi, je suis déjà toi. Cours !",
+  "silence": 0.5
+ },
+ {
+  "id": "b6",
+  "qui": "M",
+  "dit": "Merci… moi.",
+  "affiche": "Merci… moi.",
+  "silence": 0.6
+ },
+ {
+  "id": "c1",
+  "qui": "L",
+  "dit": "La route disparaît ! Cours !",
+  "affiche": "La route disparaît ! Cours !",
+  "silence": 1.4
+ },
+ {
+  "id": "c2",
+  "qui": "M",
+  "dit": "Je vois une porte !",
+  "affiche": "Je vois une porte !",
+  "silence": 0.3
+ },
+ {
+  "id": "c21",
+  "qui": "L",
+  "dit": "Une porte, au milieu d'un champ ?",
+  "affiche": "Une porte, au milieu d'un champ ?",
+  "silence": 0.25
+ },
+ {
+  "id": "c22",
+  "qui": "M",
+  "dit": "T'as une meilleure idée ?",
+  "affiche": "T'as une meilleure idée ?",
+  "silence": 0.3
+ },
+ {
+  "id": "c3",
+  "qui": "L",
+  "dit": "Saute !",
+  "affiche": "Saute !",
+  "silence": 1.6
+ },
+ {
+  "id": "d1",
+  "qui": "M",
+  "dit": "On est… chez moi ?",
+  "affiche": "On est… chez moi ?",
+  "silence": 0.4
+ },
+ {
+  "id": "d2",
+  "qui": "L",
+  "dit": "On a réussi, Milo !",
+  "affiche": "On a réussi, Milo !",
+  "silence": 0.5
+ },
+ {
+  "id": "d3",
+  "qui": "L",
+  "dit": "J'ai encore de la terre plein les chaussures.",
+  "affiche": "J'ai encore de la terre plein les chaussures.",
+  "silence": 0.6
+ },
+ {
+  "id": "d31",
+  "qui": "M",
+  "dit": "Moi aussi. Donc c'était vrai.",
+  "affiche": "Moi aussi. Donc c'était vrai.",
+  "silence": 0.6
+ },
+ {
+  "id": "d4",
+  "qui": "L",
+  "dit": "Et ton téléphone, il fait quoi ?",
+  "affiche": "Et ton téléphone, il fait quoi ?",
+  "silence": 0.4
+ },
+ {
+  "id": "d5",
+  "qui": "M",
+  "dit": "Il compose un numéro tout seul…",
+  "affiche": "Il compose un numéro tout seul…",
+  "silence": 0.8
+ },
+ {
+  "id": "d6",
+  "qui": "T",
+  "dit": "Allô ?",
+  "affiche": "Allô ?",
+  "silence": 0.6
+ },
+ {
+  "id": "d7",
+  "qui": "M",
+  "dit": "Milo ? C'est moi. Enfin… c'est toi.",
+  "affiche": "Milo ? C'est moi. Enfin… c'est toi.",
+  "silence": 2.4
+ }
+]
