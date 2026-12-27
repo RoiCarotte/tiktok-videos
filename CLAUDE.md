@@ -33,7 +33,7 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 - Personnages, textes et nom à nous : ne jamais reprendre ceux d'une autre chaîne. Ne pas présenter une histoire inventée comme vraie.
 - Contrôler la voix en la retranscrivant avec Whisper (sherpa-onnx, modèle small) : Claude n'entend pas le son.
 
-## Série « Les étages interdits » (demandée par le propriétaire le 27/12/2026)
+## Série « Milo & Lina » (première histoire : « Les étages interdits » ; demandée par le propriétaire le 27/12/2026)
 **État : épisode 1 validé et programmé le 27/12/2026. Cette série remplace les vidéos courtes et le calendrier des « Règles fixes » (la règle « pas de personnages ni d'histoire racontée » ne s'applique plus).** Toujours 10 vidéos par semaine, à 18h00 les jours à une vidéo, à 12h00 et 18h00 les jours à deux. Quand une histoire est finie, en inventer une nouvelle.
 
 | Jour | Vidéos |
@@ -47,9 +47,10 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 | Dimanche | 2 vidéos : les deux fins de C |
 
 - Épisodes de 1 à 2 minutes. Il regarde et valide toujours chaque vidéo avant programmation, en une fois pour la semaine.
-- **Titres et descriptions TikTok : ne jamais dire ce qui se passe dans la vidéo** (demande du propriétaire, 27/12/2026). Donner le nom de la série, le numéro, une phrase qui intrigue, « A ou B ? » s'il y a un choix, et les hashtags. Pas de personnage double, de monstre, de lieu ni de fin révélés. Même règle pour le texte affiché au début de la vidéo.
+- **Titres et descriptions TikTok : ne jamais dire ce qui se passe dans la vidéo** (demande du propriétaire, 27/12/2026). Donner « Milo & Lina », le numéro, une phrase qui intrigue, « A ou B ? » s'il y a un choix, et les hashtags. Pas de personnage double, de monstre, de lieu ni de fin révélés. Même règle pour le texte affiché au début de la vidéo.
 - Compte TikTok renommé le 27/12/2026 : `milo.lina.officiel` (avant : `roi_carotte`). Photo de profil : `profil/profil-milo-lina.png`. Milo est roux, sweat orange (`lina(GARCON)` dans `scene.html`).
-- Univers : un ascenseur s'arrête à des étages qui n'existent pas, chaque étage est un monde avec son piège. Milo (on voit par ses yeux), Lina, les Copies (doubles aux yeux qui brillent). Univers original, rien d'une autre chaîne.
+- **Chaque nouvelle histoire est vraiment nouvelle : autre lieu, autre aventure, autre idée de départ (demande du propriétaire, 27/12/2026).** L'ascenseur ne sert que pour l'histoire de l'épisode 1 et ses deux fins. Ce qui reste toujours pareil : Milo, Lina, leurs voix, le style de dessin.
+- Personnages : Milo (on voit par ses yeux), Lina, les Copies (doubles aux yeux qui brillent). Univers original, rien d'une autre chaîne.
 - Voix fixes : Lina = `voix/lina.wav`, Milo = `voix/milo.wav` (voix inventées par synthèse, choisies par lui). Une Copie a la voix de celui qu'elle copie, avec l'écho de `son.py`.
 - Nouveau personnage qui parle : pas à chaque épisode. Fille = voix de fille, garçon = voix de garçon, monstre = voix de monstre, avec la bonne intonation. L'inventer avec `inventer_voix.py` (description en français), garder le wav dans `voix/` et le réutiliser.
 - Tout garder dans `videos/etages/` pour aller plus vite : décors, personnages, voix, répliques, scripts.
