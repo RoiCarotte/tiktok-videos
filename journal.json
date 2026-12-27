@@ -282,6 +282,17 @@
       "faits": [],
       "description": "Milo & Lina 😮 Équipe A, vous aviez raison… ou pas ? L'autre fin sort ce soir 👇",
       "stats": null
+    },
+    {
+      "nom": "ml-04-fin-B",
+      "theme": "Milo & Lina, histoire 4 : cabine téléphonique à minuit",
+      "format": "fin du choix B",
+      "duree_s": 64.3,
+      "prevue": "2027-01-03T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 🤯 Équipe B, regardez deux fois… Tu as compris la fin ? 👇",
+      "stats": null
     }
   ],
   "bilans": []

@@ -62,7 +62,8 @@ Fabriquer un épisode (dans `videos/etages/`, un dossier `ep/<nom>/` par épisod
 3. `python repliques.py <nom> ...` : voix (modèle libre Qwen3-TTS, venv avec `pip install qwen-tts sherpa-onnx soundfile` ; Whisper contrôle). Environ 20 s par réplique. Rien d'autre de lourd en même temps : la machine n'a que 8 Go. Nouvelle voix : `inventer_voix.py`, puis une ligne dans `PERSOS`.
 4. `python3 minutage.py <nom>`, `ep/<nom>/sons.json` (bruitages), `python3 son.py <nom>`.
 5. `./rendre.sh <nom> <sortie.mp4>` (6 à 10 min), puis `python3 ecoute.py mix.wav <nom>` pour vérifier que chaque réplique s'entend.
-Outils partagés : `scene.html` (moteur, personnages, cabine et couloir de l'épisode 1), `ep/2` (aquarium, œil géant), `ep/3/decor.js` (chambre de géant, ours, train), `ep/3b` (chat géant).
+Outils partagés : `scene.html` (moteur, personnages, cabine et couloir de l'épisode 1), `ep/2` (aquarium, œil géant), `ep/3/decor.js` (chambre de géant, ours, train), `ep/3b` (chat géant), `ep/4/decor.js` (route à minuit, cabine téléphonique, bus, visage de Milo), `ep/4a` (intérieur de bus, montre), `ep/4b` (téléphone portable).
+Pour aller vite : écrire tous les dialogues, dessiner et regarder toutes les planches d'abord, puis `./chaine.sh <ep>=<sortie.mp4> ...` enchaîne voix, son et rendu (environ 20 min par épisode ; 2 h au maximum par lancement en arrière-plan). Ensuite `./verifier.sh <vidéo> <ep>`, `publier.py`, puis `etat.py` après accord. Relire `voix.log` : une réplique notée sous 0,8 est mal prononcée, la reformuler.
 
 ## Bilan du samedi
 Chiffre le plus important : temps moyen regardé divisé par la durée. Objectif : passer d'environ 20 % à 50 %. Comparer l'ancien et le nouveau format, avec et sans voix.
