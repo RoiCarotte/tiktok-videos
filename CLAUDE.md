@@ -48,6 +48,7 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 
 - Épisodes de 1 à 2 minutes. Il regarde et valide toujours chaque vidéo avant programmation, en une fois pour la semaine.
 - **Titres et descriptions TikTok : ne jamais dire ce qui se passe dans la vidéo** (demande du propriétaire, 27/12/2026). Donner le nom de la série, le numéro, une phrase qui intrigue, « A ou B ? » s'il y a un choix, et les hashtags. Pas de personnage double, de monstre, de lieu ni de fin révélés. Même règle pour le texte affiché au début de la vidéo.
+- Compte TikTok renommé le 27/12/2026 : `milo.lina.officiel` (avant : `roi_carotte`). Photo de profil : `profil/profil-milo-lina.png`. Milo est roux, sweat orange (`lina(GARCON)` dans `scene.html`).
 - Univers : un ascenseur s'arrête à des étages qui n'existent pas, chaque étage est un monde avec son piège. Milo (on voit par ses yeux), Lina, les Copies (doubles aux yeux qui brillent). Univers original, rien d'une autre chaîne.
 - Voix fixes : Lina = `voix/lina.wav`, Milo = `voix/milo.wav` (voix inventées par synthèse, choisies par lui). Une Copie a la voix de celui qu'elle copie, avec l'écho de `son.py`.
 - Nouveau personnage qui parle : pas à chaque épisode. Fille = voix de fille, garçon = voix de garçon, monstre = voix de monstre, avec la bonne intonation. L'inventer avec `inventer_voix.py` (description en français), garder le wav dans `voix/` et le réutiliser.
