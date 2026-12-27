@@ -6,7 +6,9 @@ torch.set_num_threads(2)
 REF="Pourquoi il s'arrête ? Appuie, vite ! Non… l'écoute pas ! C'est pas moi !"
 W='/home/claude/voix/sherpa-onnx-whisper-small/small'
 a=s.OfflineRecognizer.from_whisper(encoder=W+'-encoder.int8.onnx',decoder=W+'-decoder.int8.onnx',tokens=W+'-tokens.txt',language='fr',task='transcribe')
-def net(x): return re.sub('[^a-z0-9]','',unicodedata.normalize('NFD',x.lower().replace('13','treize').replace('12','douze').replace('14','quatorze').replace('11','onze')).encode('ascii','ignore').decode())
+def net(x):
+    x=re.sub(r'\b10\b','dix',re.sub(r'\b3\b','trois',re.sub(r'\b2\b','deux',re.sub(r'\b1\b','un',x))))
+    return re.sub('[^a-z0-9]','',unicodedata.normalize('NFD',x.lower().replace('13','treize').replace('12','douze').replace('14','quatorze').replace('11','onze')).encode('ascii','ignore').decode())
 m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base",device_map="cpu",dtype=torch.bfloat16)
 # un personnage = une lettre, un wav dans voix/, et le texte exact dit dans ce wav
 PERSOS=dict(L=('lina',REF),M=('milo',REF),G=('gardien',"Qui a réveillé l'étage moins sept ? Une énigme. Une seule. Si vous vous trompez, je garde l'ascenseur."),
@@ -29,6 +31,6 @@ for n in sys.argv[1:]:                                  # python repliques.py 1a
             if d['id'] not in score or n>score[d['id']][0]+.02: score[d['id']]=(n,k)
             if n>.93: break
         json.dump(score,open(E+'/prises.json','w')); faits+=1
-        if faits==6: sys.stdout.flush(); os.execv(sys.executable,[sys.executable]+sys.argv)   # la mémoire gonfle et tout ralentit : on repart à neuf, les prises faites sont gardées
+        if faits==5 or time.time()-t0>45 and faits>1: sys.stdout.flush(); os.execv(sys.executable,[sys.executable]+sys.argv)   # la mémoire gonfle et tout ralentit : on repart à neuf, les prises faites sont gardées
 
     print('FINI',n,flush=True)

@@ -227,6 +227,17 @@
       "faits": [],
       "description": "Milo & Lina 😨 Tu aurais trouvé la réponse, toi ? Regarde bien la fin 👀",
       "stats": null
+    },
+    {
+      "nom": "ml-03-chambre",
+      "theme": "Milo & Lina, histoire 3 : chambre de géant, ours en peluche",
+      "format": "histoire à choix (A sous le lit / B le train)",
+      "duree_s": 68.8,
+      "prevue": "2026-12-31T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 🧸 Tu ferais quoi à leur place ? A ou B ? 👇 La suite demain.",
+      "stats": null
     }
   ],
   "bilans": []

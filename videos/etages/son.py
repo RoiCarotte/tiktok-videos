@@ -12,8 +12,8 @@ def bruit(d,c): n=r.standard_normal(int(d*SR)); f=np.fft.rfft(n); q=np.fft.rfftf
 for x,k in zip(P,L):
     x=x*(.17/np.sqrt(np.mean(x[np.abs(x)>.02]**2)))
     if k['qui']=='G':                                  # monstre : voix abaissée, doublée d'un grondement et d'une grande résonance
-        x=np.interp(np.arange(0,len(x),.86),np.arange(len(x)),x); x=x[:int((k['fin']-k['debut'])*SR*1.17)]; g=np.interp(np.arange(0,len(x),.5),np.arange(len(x)),x)[:len(x)]; met(v,k['debut'],g,.4)
-        for i,d in enumerate((.09,.21,.37,.55)): met(v,k['debut']+d,x,.34*.62**i)
+        x=np.interp(np.arange(0,len(x),.92),np.arange(len(x)),x); x=x[:int((k['fin']-k['debut'])*SR*1.1)]; g=np.interp(np.arange(0,len(x),.5),np.arange(len(x)),x)[:len(x)]; met(v,k['debut'],g,.24)
+        for i,d in enumerate((.09,.21,.37,.55)): met(v,k['debut']+d,x,.17*.6**i)
     if k['qui']=='C' and not k.get('net'):                                  # la copie : écho de couloir et ombre grave
         g=np.interp(np.arange(0,len(x),.84),np.arange(len(x)),x); met(v,k['debut']+.012,g[:int(len(x)*1.15)],.28)
         for i,d in enumerate((.13,.26,.4)): met(v,k['debut']+d,x,.26*.55**i)
