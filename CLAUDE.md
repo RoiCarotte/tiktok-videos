@@ -33,6 +33,11 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 - Personnages, textes et nom à nous : ne jamais reprendre ceux d'une autre chaîne. Ne pas présenter une histoire inventée comme vraie.
 - Contrôler la voix en la retranscrivant avec Whisper (sherpa-onnx, modèle small) : Claude n'entend pas le son.
 
+## Essai « Les étages interdits » (27/12/2026)
+Demandé par le propriétaire, en plus des 10 vidéos. Ne pas faire d'autre épisode ni programmer celui-ci sans son accord écrit.
+Un ascenseur s'arrête à des étages qui n'existent pas ; chaque étage est un monde avec son piège. Milo (on voit par ses yeux), Lina, les Copies (doubles aux yeux qui brillent). Univers original.
+Sources dans `videos/etages/` : `voix_ep1.py` (voix), `scene.html` + `filme.mjs` (3D three.js, `node filme.mjs stills 1,5` puis `video`), `son.py` (mixage).
+
 ## Bilan du dimanche
 Chiffre le plus important : temps moyen regardé divisé par la durée. Objectif : passer d'environ 20 % à 50 %. Comparer l'ancien et le nouveau format, avec et sans voix.
 Lire dans Buffer (`list_posts`, `includeMetrics: true`) toutes les statistiques fournies : vues, likes, commentaires, partages. Comparer à âge égal (une vidéo de la veille n'a pas eu le temps de monter). Noter le résultat dans `journal.json`. Avec moins de 8 vidéos, parler d'indice, pas de conclusion. Environ 2 vidéos sur 3 reprennent le style gagnant, 1 sur 3 essaie autre chose.
