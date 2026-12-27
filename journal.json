@@ -271,6 +271,17 @@
       "faits": [],
       "description": "Milo & Lina 😰 Et toi, tu fais confiance à qui ? A ou B ? 👇 La suite demain.",
       "stats": null
+    },
+    {
+      "nom": "ml-04-fin-A",
+      "theme": "Milo & Lina, histoire 4 : cabine téléphonique à minuit",
+      "format": "fin du choix A",
+      "duree_s": 65.8,
+      "prevue": "2027-01-03T12:00:00+01:00",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 😮 Équipe A, vous aviez raison… ou pas ? L'autre fin sort ce soir 👇",
+      "stats": null
     }
   ],
   "bilans": []
