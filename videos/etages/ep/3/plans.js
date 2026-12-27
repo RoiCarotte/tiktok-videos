@@ -1,7 +1,7 @@
 // La chambre de géant, avec un choix
 export default k=>{const{dt,fn,P,pr,cl,mix,bruit,vue,place,pose,A,repos,crispe,tend,main,mains,cabine}=k,d=decor(k),{ici,ours,majOurs,rang,train,ch}=d;
 const PAS=[fn('c1',.1),fn('c1',.65),fn('c1',1.15)],ARR=fn('c1',1.2),FIN=fn('d6',1.35);
-const etat=t=>{const c=x=>t>x?Math.exp(-6*(t-x)):0;return{couloir:false,dehors:false,fond:[.10,.12,.30],cab:.9,tremble:.9*Math.max(...PAS.map(c))+.12*k.pN+1.0*c(fn('b5',.35))}};
+const etat=t=>{const c=x=>t>x?Math.exp(-6*(t-x)):0;return{couloir:false,dehors:false,fond:[.14,.16,.40],cab:.9,tremble:.9*Math.max(...PAS.map(c))+.12*k.pN+1.0*c(fn('b5',.35))}};
 const L=(x,z,f)=>(t,q,u)=>{ici(x,z);ours.visible=!(t<ARR-1.1);return f(t,q,u)};
 const nez=(z,o={})=>(t,q)=>{ours.visible=true;ours.position.set(o.x??0,0,z);majOurs(t,{b:k.pN,...(o.o?o.o(t,q):{})});ch.position.set(0,0,0);ch.rotation.y=0;vue([(o.x??0)*.6,1.55,z+(o.r??12)-.6*q],[o.x??0,o.y??6.6,z],o.f??56)};
 const PLANS=[[0,L(-2,2,(t,q)=>{place(A,-.05,-.55,.05);pose(A,{t,peur:0,sourire:.1,re:[0,0],bras:repos,tz:.3+.1*Math.sin(t*14)*(t>.3?1:0),pen:.06*Math.sin(t*14)});A.yeux.forEach(y=>y.pau.rotation.x=1.5);vue([.03,1.57,.55],[-.04,1.47,-.5],56);main(1,[.36,-.5,-.1],[.14+.015*Math.sin(t*14),-.24,-.62],0,-.4)})],

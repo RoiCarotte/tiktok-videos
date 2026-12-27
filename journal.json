@@ -201,7 +201,7 @@
       "format": "fin du choix A",
       "duree_s": 63.5,
       "prevue": "2026-12-29T12:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [],
       "description": "Milo & Lina 😳 Tu avais choisi A ? Voilà ce qui se passe… L'autre fin sort ce soir 👇",
       "stats": null
@@ -212,7 +212,7 @@
       "format": "fin du choix B",
       "duree_s": 60.8,
       "prevue": "2026-12-29T18:00:00+01:00",
-      "etat": "à valider",
+      "etat": "programmée",
       "faits": [],
       "description": "Milo & Lina 😱 Et si tu avais choisi B ? Regarde jusqu'à la dernière seconde 👀",
       "stats": null
