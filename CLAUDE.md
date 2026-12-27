@@ -55,12 +55,13 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 - Nouveau personnage qui parle : pas à chaque épisode. Fille = voix de fille, garçon = voix de garçon, monstre = voix de monstre, avec la bonne intonation. L'inventer avec `inventer_voix.py` (description en français), garder le wav dans `voix/` et le réutiliser.
 - Tout garder dans `videos/etages/` pour aller plus vite : décors, personnages, voix, répliques, scripts.
 
-Fabriquer un épisode (dans `videos/etages/`, qui contient l'épisode 1 comme modèle) :
-1. `dialogue.json` : répliques (`id`, `qui`, `dit`, `affiche`, `silence`).
-2. `repliques.py` : enregistre et contrôle avec Whisper, environ 30 s par réplique. Il faut un venv avec `pip install qwen-tts sherpa-onnx soundfile` ; le modèle Qwen3-TTS (4,5 Go, libre) vient de huggingface.co, autorisé dans ses réglages. Ne pas le lancer deux fois en même temps (mémoire).
-3. `minutage.py` puis `son.py` : `temps.json`, `voix.pkl`, `son.wav`.
-4. `scene.html` : décors, personnages (`lina()`, `pose()`, `brasMilo()`) et liste `PLANS` (un plan par réplique). `npm i three@0.170`, puis `node filme.mjs stills 1,5`, regarder, puis `node filme.mjs video debut fin sortie.mp4` en deux moitiés en parallèle.
-5. Assembler avec ffmpeg (`concat -c copy`, `loudnorm=I=-14`), vérifier et envoyer.
+Fabriquer un épisode (dans `videos/etages/`, un dossier `ep/<nom>/` par épisode ; `npm i three@0.170` dans `videos/etages/`) :
+1. `ep/<nom>/dialogue.json` : répliques (`id`, `qui`, `dit`, `affiche`, `silence` ; `net: 1` = voix sans effet). Viser 25 à 30 répliques pour dépasser la minute.
+2. `python3 brouillon.py <nom>` (minutage provisoire), `ep/<nom>/plans.js` (mise en scène : décor, plans, `etat`), puis `./planche.sh <nom>` : une image par plan, à regarder.
+3. `python repliques.py <nom> ...` : voix (modèle libre Qwen3-TTS, venv avec `pip install qwen-tts sherpa-onnx soundfile` ; Whisper contrôle). Environ 20 s par réplique. Rien d'autre de lourd en même temps : la machine n'a que 8 Go. Nouvelle voix : `inventer_voix.py`, puis une ligne dans `PERSOS`.
+4. `python3 minutage.py <nom>`, `ep/<nom>/sons.json` (bruitages), `python3 son.py <nom>`.
+5. `./rendre.sh <nom> <sortie.mp4>` (6 à 10 min), puis `python3 ecoute.py mix.wav <nom>` pour vérifier que chaque réplique s'entend.
+Outils partagés : `scene.html` (moteur, personnages, cabine et couloir de l'épisode 1), `ep/2` (aquarium, œil géant), `ep/3/decor.js` (chambre de géant, ours, train), `ep/3b` (chat géant).
 
 ## Bilan du dimanche
 Chiffre le plus important : temps moyen regardé divisé par la durée. Objectif : passer d'environ 20 % à 50 %. Comparer l'ancien et le nouveau format, avec et sans voix.

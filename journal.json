@@ -194,6 +194,28 @@
       "faits": [],
       "description": "Les étages interdits, épisode 1 😳 Regarde jusqu'à la fin et choisis : A ou B ? 👇 La suite demain.",
       "stats": null
+    },
+    {
+      "nom": "etages-interdits-ep1-fin-A",
+      "theme": "Milo & Lina, histoire 1 (ascenseur)",
+      "format": "fin du choix A",
+      "duree_s": 63.5,
+      "prevue": "2026-12-29T12:00:00+01:00",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 😳 Tu avais choisi A ? Voilà ce qui se passe… L'autre fin sort ce soir 👇",
+      "stats": null
+    },
+    {
+      "nom": "etages-interdits-ep1-fin-B",
+      "theme": "Milo & Lina, histoire 1 (ascenseur)",
+      "format": "fin du choix B",
+      "duree_s": 60.8,
+      "prevue": "2026-12-29T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 😱 Et si tu avais choisi B ? Regarde jusqu'à la dernière seconde 👀",
+      "stats": null
     }
   ],
   "bilans": []
