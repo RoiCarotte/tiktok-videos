@@ -21,10 +21,10 @@
   "silence": 0.9
  },
  {
-  "id": "a4",
+  "id": "a41",
   "qui": "L",
-  "dit": "Ça roule ! Ça roule !",
-  "affiche": "Ça roule ! Ça roule !",
+  "dit": "On avance ! On avance !",
+  "affiche": "On avance ! On avance !",
   "silence": 0.6
  },
  {
@@ -77,10 +77,10 @@
   "silence": 0.8
  },
  {
-  "id": "b6",
+  "id": "b61",
   "qui": "N",
-  "dit": "Coucou.",
-  "affiche": "Coucou.",
+  "dit": "Coucou, mes petits.",
+  "affiche": "Coucou, mes petits.",
   "silence": 0.8
  },
  {

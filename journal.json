@@ -249,6 +249,17 @@
       "faits": [],
       "description": "Milo & Lina 😳 Équipe A, c'est votre fin… Vous aviez bien choisi ? L'autre sort ce soir 👇",
       "stats": null
+    },
+    {
+      "nom": "ml-03-fin-B",
+      "theme": "Milo & Lina, histoire 3 : chambre de géant",
+      "format": "fin du choix B",
+      "duree_s": 64.8,
+      "prevue": "2027-01-01T18:00:00+01:00",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 😂 Équipe B, accrochez-vous… Personne n'avait prévu la dernière seconde 👀",
+      "stats": null
     }
   ],
   "bilans": []
