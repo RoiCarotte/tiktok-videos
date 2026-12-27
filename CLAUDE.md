@@ -46,6 +46,7 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 | Samedi | histoire C, se termine sur un choix |
 | Dimanche | 2 vidéos : les deux fins de C |
 
+- **Fabrication le samedi à partir de 16h36** (tâche programmée) : la limite d'utilisation du propriétaire se remet à zéro le samedi à 15h. On fabrique alors la semaine du lundi suivant. Buffer gratuit = 10 posts en attente : programmer le reste le dimanche après 18h30.
 - Épisodes de 1 à 2 minutes. Il regarde et valide toujours chaque vidéo avant programmation, en une fois pour la semaine.
 - **Titres et descriptions TikTok : ne jamais dire ce qui se passe dans la vidéo** (demande du propriétaire, 27/12/2026). Donner « Milo & Lina », le numéro, une phrase qui intrigue, « A ou B ? » s'il y a un choix, et les hashtags. Pas de personnage double, de monstre, de lieu ni de fin révélés. Même règle pour le texte affiché au début de la vidéo.
 - Compte TikTok renommé le 27/12/2026 : `milo.lina.officiel` (avant : `roi_carotte`). Photo de profil : `profil/profil-milo-lina.png`. Milo est roux, sweat orange (`lina(GARCON)` dans `scene.html`).
@@ -63,6 +64,6 @@ Fabriquer un épisode (dans `videos/etages/`, un dossier `ep/<nom>/` par épisod
 5. `./rendre.sh <nom> <sortie.mp4>` (6 à 10 min), puis `python3 ecoute.py mix.wav <nom>` pour vérifier que chaque réplique s'entend.
 Outils partagés : `scene.html` (moteur, personnages, cabine et couloir de l'épisode 1), `ep/2` (aquarium, œil géant), `ep/3/decor.js` (chambre de géant, ours, train), `ep/3b` (chat géant).
 
-## Bilan du dimanche
+## Bilan du samedi
 Chiffre le plus important : temps moyen regardé divisé par la durée. Objectif : passer d'environ 20 % à 50 %. Comparer l'ancien et le nouveau format, avec et sans voix.
 Lire dans Buffer (`list_posts`, `includeMetrics: true`) toutes les statistiques fournies : vues, likes, commentaires, partages. Comparer à âge égal (une vidéo de la veille n'a pas eu le temps de monter). Noter le résultat dans `journal.json`. Avec moins de 8 vidéos, parler d'indice, pas de conclusion. Environ 2 vidéos sur 3 reprennent le style gagnant, 1 sur 3 essaie autre chose.
