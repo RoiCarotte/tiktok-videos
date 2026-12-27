@@ -34,8 +34,7 @@ Tout ce dépôt est public : aucune donnée personnelle, aucun mot de passe.
 - Contrôler la voix en la retranscrivant avec Whisper (sherpa-onnx, modèle small) : Claude n'entend pas le son.
 
 ## Série « Les étages interdits » (demandée par le propriétaire le 27/12/2026)
-**État : épisode 1 en attente de sa validation. Tant qu'il n'a pas écrit qu'il valide, le calendrier des « Règles fixes » reste valable et aucun épisode n'est programmé.**
-Une fois l'épisode 1 validé, cette série remplace les vidéos courtes. Elle fait aussi 10 vidéos par semaine :
+**État : épisode 1 validé et programmé le 27/12/2026. Cette série remplace les vidéos courtes et le calendrier des « Règles fixes » (la règle « pas de personnages ni d'histoire racontée » ne s'applique plus).** Toujours 10 vidéos par semaine, à 18h00 les jours à une vidéo, à 12h00 et 18h00 les jours à deux. Quand une histoire est finie, en inventer une nouvelle.
 
 | Jour | Vidéos |
 |---|---|
