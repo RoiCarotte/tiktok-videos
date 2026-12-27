@@ -42,10 +42,10 @@
   "silence": 0.3
  },
  {
-  "id": "a7",
+  "id": "a71",
   "qui": "P",
-  "dit": "Pas avant, non.",
-  "affiche": "Pas avant, non.",
+  "dit": "Non. Avant, j'étais comme vous.",
+  "affiche": "Non. Avant, j'étais comme vous.",
   "silence": 0.6
  },
  {

@@ -238,6 +238,17 @@
       "faits": [],
       "description": "Milo & Lina 😱 Tu ferais quoi à leur place ? A ou B ? 👇 La suite demain.",
       "stats": null
+    },
+    {
+      "nom": "ml-03-fin-A",
+      "theme": "Milo & Lina, histoire 3 : chambre de géant",
+      "format": "fin du choix A",
+      "duree_s": 72.8,
+      "prevue": "2027-01-01T12:00:00+01:00",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 😳 Équipe A, c'est votre fin… Vous aviez bien choisi ? L'autre sort ce soir 👇",
+      "stats": null
     }
   ],
   "bilans": []
