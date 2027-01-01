@@ -299,8 +299,8 @@
       "theme": "Milo & Lina, histoire 5 : cuisine de Mamie, pâte à crêpes vivante (genre : comédie)",
       "format": "histoire complète sans choix, 1 min 46",
       "duree_s": 106.2,
-      "prevue": "",
-      "etat": "à valider",
+      "prevue": null,
+      "etat": "test : le propriétaire la publie lui-même dans TikTok, ne pas programmer dans Buffer ; comparer avec les vidéos sorties par Buffer",
       "faits": [],
       "description": "Milo & Lina 😂 Ça avait pourtant bien commencé… Attends la toute dernière phrase 👀",
       "stats": null
