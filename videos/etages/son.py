@@ -17,6 +17,9 @@ for x,k in zip(P,L):
     if k['qui']=='C' and not k.get('net'):                                  # la copie : écho de couloir et ombre grave
         g=np.interp(np.arange(0,len(x),.84),np.arange(len(x)),x); met(v,k['debut']+.012,g[:int(len(x)*1.15)],.28)
         for i,d in enumerate((.13,.26,.4)): met(v,k['debut']+d,x,.26*.55**i)
+    if k.get('gros'):                                  # la même voix, mais géante
+        x=np.interp(np.arange(0,len(x),.76),np.arange(len(x)),x)
+        for i,d in enumerate((.12,.27,.45)): met(v,k['debut']+d,x,.3*.55**i)
     if k['qui']=='T':
         f=np.fft.rfft(x); q=np.fft.rfftfreq(len(x),1/SR); f*=(q>420)&(q<3000); x=np.tanh(np.fft.irfft(f,len(x))*2.6)*.62
     met(v,k['debut'],x,1)
@@ -50,6 +53,7 @@ S=dict(ambiance=lambda a,z,g:met(b,a,1.4*np.sin(2*np.pi*43*X(z-a))*(1+.4*np.sin(
  neon=lambda a,z,g:met(b,a,np.sign(np.sin(2*np.pi*100*X(z-a)))*r.random(int((z-a)*SR))*.7,g),
  touches=lambda a,z,g:[met(b,t,(np.sin(2*np.pi*r.choice([697,770,852,941])*X(.11))+np.sin(2*np.pi*r.choice([1209,1336,1477])*X(.11)))*np.minimum(np.minimum(X(.11)/.01,(.11-X(.11))/.02),1),g) for t in np.arange(a,z,.19)],
  tic=lambda a,z,g:[met(b,t,bruit(.03,(2600,900))*np.exp(-X(.03)*140),g) for t in np.arange(a,z,.25)],
+ pizz=lambda a,z,g:[met(b,t,(np.sin(2*np.pi*f*X(.3))+.4*np.sin(4*np.pi*f*X(.3)))*np.exp(-X(.3)*13),g) for i,t in enumerate(np.arange(a,z-.3,.21)) for f in [(130.8,0,329.6,392,98,0,329.6,440,146.8,0,349.2,440,98,392,329.6,293.7)[i%16]] if f],   # petite musique rigolote
  vent=lambda a,z,g:met(b,a,bruit(z-a,(500,260))*(1+.6*np.sin(2*np.pi*.35*X(z-a)))*np.minimum(np.minimum(X(z-a)/.6,(z-a-X(z-a))/.6),1).clip(0),g))
 for n,a,z,g in json.load(open(E+'/sons.json')):
     a=inst(a); z=D if z is None else inst(z); assert 0<=a<=D+.01,(n,a)

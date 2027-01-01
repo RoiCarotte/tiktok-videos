@@ -293,6 +293,17 @@
       "faits": [],
       "description": "Milo & Lina 🤯 Équipe B, regardez deux fois… Tu as compris la fin ? 👇",
       "stats": null
+    },
+    {
+      "nom": "ml-05-cuisine",
+      "theme": "Milo & Lina, histoire 5 : cuisine de Mamie, pâte à crêpes vivante (genre : comédie)",
+      "format": "histoire complète sans choix, 1 min 46",
+      "duree_s": 106.2,
+      "prevue": "",
+      "etat": "à valider",
+      "faits": [],
+      "description": "Milo & Lina 😂 Ça avait pourtant bien commencé… Attends la toute dernière phrase 👀",
+      "stats": null
     }
   ],
   "bilans": []

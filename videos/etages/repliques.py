@@ -13,6 +13,7 @@ m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base",device_map="cpu"
 # un personnage = une lettre, un wav dans voix/, et le texte exact dit dans ce wav
 PERSOS=dict(L=('lina',REF),M=('milo',REF),G=('gardien',"Qui a réveillé l'étage moins sept ? Une énigme. Une seule. Si vous vous trompez, je garde l'ascenseur."),
     N=('ours',"Oh ! Des nouveaux jouets ! N'ayez pas peur. Je prends toujours soin de mes jouets. Un… Deux… Trois…"),P=('nina',"Moi, c'est Nina. Je suis là depuis trois ans. Personne n'a jamais osé tirer dessus."))
+PERSOS['B']=('pate',"Ha ha ha ha ! Papa ! Moi, j'ai faim ! Encore ! Encore des gâteaux ! Ha ha ha !")
 PERSOS['T']=PERSOS['M']   # Milo au téléphone
 V={q:m.create_voice_clone_prompt(ref_audio=f'voix/{f}.wav',ref_text=x) for q,(f,x) in PERSOS.items() if os.path.exists(f'voix/{f}.wav')}; V['C']=V['L']
 faits=0

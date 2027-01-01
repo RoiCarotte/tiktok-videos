@@ -10,7 +10,7 @@ for i,d in enumerate(D):
         if m in '?!:': g[-1]+=' '+m
         else: g.append(m)
     p=np.array([len(m)+1.5+(3 if m[-1] in '?!.,…:' else 0) for m in g]); k=np.concatenate([[0],np.cumsum(p)])/p.sum()*n+t
-    T.append(dict(id=d['id'],qui=d['qui'],net=d.get('net',0),debut=round(t,3),fin=round(t+n,3),mots=[[m,round(float(k[j]),3),round(float(k[j+1]),3)] for j,m in enumerate(g)])); P.append(x)
+    T.append(dict(id=d['id'],qui=d['qui'],net=d.get('net',0),gros=d.get('gros',0),debut=round(t,3),fin=round(t+n,3),mots=[[m,round(float(k[j]),3),round(float(k[j+1]),3)] for j,m in enumerate(g)])); P.append(x)
     t=max(t+n,T[-2]['fin'] if len(T)>1 else 0)+d['silence']
 json.dump(dict(lignes=T,duree=round(t,2)),open(E+'/temps.json','w'),ensure_ascii=False); pickle.dump(P,open(E+'/voix.pkl','wb')); print('durée',round(t,1))
 assert 60<t<120, 'entre 1 et 2 minutes'
